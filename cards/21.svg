@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" role="img" aria-labelledby="title desc">
+  <title id="title">唯物论：哲学基本问题、物质意识与运动静止</title>
+  <desc id="desc">哲学基本问题、物质的客观实在性与运动、意识的器官、客观来源、主观形式和能动作用。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; fill: #19354b; }
+      .title { font-size: 34px; font-weight: 700; }
+      .heading { font-size: 24px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .body { font-size: 18px; fill: #38546b; }
+      .blue { fill: #275e9b; }
+      .green { fill: #1d6958; }
+      .warm { fill: #8d4b25; }
+      .card { fill: #fff; stroke: #d7e3ed; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="800" height="820" rx="26" fill="#f2f6fa"/>
+  <text x="42" y="54" class="title">唯物论 · 物质、意识与运动</text>
+
+  <rect x="40" y="81" width="720" height="203" rx="20" class="card"/>
+  <text x="66" y="120" class="heading">哲学基本问题 · 思维与存在的关系</text>
+  <rect x="66" y="141" width="320" height="114" rx="14" fill="#eaf2ff"/>
+  <text x="84" y="177" class="label blue">何者是本原</text>
+  <text x="84" y="208" class="body">物质第一性 → 唯物主义</text>
+  <text x="84" y="235" class="body">精神第一性 → 唯心主义</text>
+  <rect x="410" y="141" width="324" height="114" rx="14" fill="#eaf5f1"/>
+  <text x="428" y="177" class="label green">思维能否正确认识存在</text>
+  <text x="428" y="208" class="body">承认世界可认识 → 可知论</text>
+  <text x="428" y="235" class="body">否认或怀疑其可知性 → 不可知论</text>
+
+  <rect x="40" y="305" width="720" height="171" rx="20" class="card"/>
+  <text x="66" y="344" class="heading">物质的两个固定搭配</text>
+  <text x="66" y="390" class="label blue">唯一特性</text>
+  <text x="283" y="390" class="body">客观实在性</text>
+  <line x1="66" y1="409" x2="734" y2="409" stroke="#d7e3ed"/>
+  <text x="66" y="445" class="label green">根本属性和存在方式</text>
+  <text x="283" y="445" class="body">运动。静止是相对的、有条件的、暂时的。</text>
+
+  <rect x="40" y="497" width="720" height="291" rx="20" class="card"/>
+  <text x="66" y="536" class="heading">意识的本质与作用</text>
+  <text x="66" y="577" class="label blue">器官</text>
+  <text x="176" y="577" class="body">人脑是物质器官，意识是人脑的机能。</text>
+  <text x="66" y="617" class="label green">客观内容</text>
+  <text x="176" y="617" class="body">反映的内容源于客观存在，反映可能失真。</text>
+  <text x="66" y="657" class="label warm">主观形式</text>
+  <text x="176" y="657" class="body">主体通过感觉、概念、判断等加工和表达。</text>
+  <rect x="66" y="682" width="320" height="80" rx="14" fill="#eaf2ff"/>
+  <text x="84" y="713" class="label blue">能动地认识世界</text>
+  <text x="84" y="740" class="body">根据调查材料制定防洪方案</text>
+  <rect x="410" y="682" width="324" height="80" rx="14" fill="#fff3e4"/>
+  <text x="428" y="713" class="label warm">通过实践改造世界</text>
+  <text x="428" y="740" class="body">依据方案施工，建成防洪设施</text>
+</svg>

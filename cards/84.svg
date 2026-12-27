@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="406" viewBox="0 0 840 406" role="img" aria-labelledby="title desc">
+  <title id="title">混合所有制资本构成</title>
+  <desc id="desc">示例企业中，国有资本占百分之四十五，集体资本占百分之十五，二者合计百分之六十，均属公有资本。剩余百分之四十为民营资本。判断控制权要看实际表决权和控制安排。</desc>
+  <rect width="840" height="406" rx="24" fill="#f3f7fa"/>
+  <defs>
+    <clipPath id="bar"><rect x="60" y="169" width="720" height="92" rx="12"/></clipPath>
+  </defs>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#18354a">
+    <text x="44" y="63" font-size="38" font-weight="700">混合所有制资本构成</text>
+    <text x="44" y="102" font-size="23" fill="#385569">某企业的资本比例示例</text>
+    <g clip-path="url(#bar)">
+      <rect x="60" y="169" width="324" height="92" fill="#236d5a"/>
+      <rect x="384" y="169" width="108" height="92" fill="#b6dfd2"/>
+      <rect x="492" y="169" width="288" height="92" fill="#315f81"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="276" y="139" font-size="24" font-weight="700" fill="#185c4d">公有资本合计 60%</text>
+      <text x="636" y="139" font-size="24" font-weight="700">非公有资本 40%</text>
+      <g font-size="21">
+        <text x="222" y="202" fill="#fff">国有资本</text>
+        <text x="438" y="202">集体资本</text>
+        <text x="636" y="202" fill="#fff">民营资本</text>
+      </g>
+      <g font-size="25" font-weight="700">
+        <text x="222" y="238" fill="#fff">45%</text>
+        <text x="438" y="238">15%</text>
+        <text x="636" y="238" fill="#fff">40%</text>
+      </g>
+    </g>
+    <path d="M60 162 V151 H492 V162 M498 162 V151 H780 V162" fill="none" stroke="#658293" stroke-width="2"/>
+    <rect x="44" y="291" width="752" height="82" rx="14" fill="#fff"/>
+    <text x="66" y="326" font-size="22">资本成分按各自的所有制性质归类。</text>
+    <text x="66" y="356" font-size="22">企业控制权依据实际表决权和控制安排判断。</text>
+  </g>
+</svg>

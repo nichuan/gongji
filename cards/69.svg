@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-labelledby="title desc">
+  <title id="title">管理决策过程与分类</title><desc id="desc">决策过程主线以及程序化、层次和环境条件分类。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:20px;font-weight:700;fill:#17324d}.b{font-size:16px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}.arrow{stroke:#6680a0;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+  <rect class="bg" width="1000" height="570" rx="24"/><text class="title" x="48" y="60">管理决策｜先找问题，再选择并反馈</text>
+  <rect class="card" x="48" y="104" width="164" height="80" rx="14"/><text class="h" x="130" y="139" text-anchor="middle">识别问题</text><text class="s" x="130" y="165" text-anchor="middle">设定目标</text>
+  <rect class="card" x="235" y="104" width="164" height="80" rx="14"/><text class="h" x="317" y="139" text-anchor="middle">拟定方案</text><text class="s" x="317" y="165" text-anchor="middle">收集信息</text>
+  <rect class="card" x="422" y="104" width="164" height="80" rx="14"/><text class="h" x="504" y="139" text-anchor="middle">评价选择</text><text class="s" x="504" y="165" text-anchor="middle">比较优缺点</text>
+  <rect class="card" x="609" y="104" width="164" height="80" rx="14"/><text class="h" x="691" y="139" text-anchor="middle">组织实施</text><text class="s" x="691" y="165" text-anchor="middle">明确责任</text>
+  <rect class="card" x="796" y="104" width="156" height="80" rx="14"/><text class="h" x="874" y="139" text-anchor="middle">检查反馈</text><text class="s" x="874" y="165" text-anchor="middle">必要时修正</text>
+  <path class="arrow" d="M212 144H228m-6-5 6 5-6 5 M399 144H415m-6-5 6 5-6 5 M586 144H602m-6-5 6 5-6 5 M773 144H789m-6-5 6 5-6 5"/>
+  <rect x="48" y="226" width="904" height="86" rx="15" fill="#e8f2ff"/><text class="h" x="78" y="263">按有无成熟规则</text><text class="b" x="340" y="263">程序化：有可复用的规则或程序</text><text class="b" x="340" y="291">非程序化：新情况缺乏固定程序</text>
+  <rect x="48" y="328" width="904" height="86" rx="15" fill="#e8f6ef"/><text class="h" x="78" y="365">按影响范围</text><text class="b" x="340" y="365">战略：长期全局　·　战术：部门阶段　·　业务：日常具体</text><text class="s" x="340" y="393">具体层级划分以教材表述和题干为准。</text>
+  <rect x="48" y="430" width="904" height="86" rx="15" fill="#fff3df"/><text class="h" x="78" y="467">按环境信息</text><text class="b" x="340" y="467">确定型：各方案结果已知　·　风险型：结果概率可估</text><text class="b" x="340" y="495">不确定型：缺乏资料，无法合理估计结果概率</text>
+  <text class="s" x="500" y="548" text-anchor="middle">分类要看题目问的是问题类型、决策层级，还是决策环境。</text>
+</svg>

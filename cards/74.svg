@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">管理学第一课高频易错辨析</title><desc id="desc">泰勒与梅奥、西蒙满意原则、直线制与职能专业化的辨析。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:20px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}</style></defs>
+  <rect class="bg" width="1000" height="560" rx="24"/><text class="title" x="48" y="60">三组易混点｜抓住题干核心词</text>
+  <rect class="card" x="48" y="100" width="904" height="110" rx="16"/><text class="h" x="78" y="139">泰勒 ≠ 梅奥</text><text class="b" x="300" y="137">泰勒：科学管理、作业效率与标准化</text><text class="s" x="300" y="174">梅奥：霍桑研究、人际关系与群体因素</text>
+  <rect class="card" x="48" y="225" width="904" height="110" rx="16"/><text class="h" x="78" y="264">满意原则</text><text class="b" x="300" y="262">西蒙：有限理性下寻找达到要求的可接受方案</text><text class="s" x="300" y="299">用标准评估当前方案，达标即可停止搜索。</text>
+  <rect class="card" x="48" y="350" width="904" height="110" rx="16"/><text class="h" x="78" y="389">直线 ≠ 职能</text><text class="b" x="300" y="387">直线制：单一指挥，统一命令</text><text class="s" x="300" y="424">职能制：按专业分工，可能多头指挥</text>
+  <rect x="48" y="480" width="904" height="48" rx="14" fill="#53627a"/><text x="500" y="511" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">统一指挥看直线；专业分工看职能；参谋支持看直线职能制。</text>
+</svg>

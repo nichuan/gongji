@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" role="img" aria-labelledby="title desc">
+  <title id="title">公共管理、政策循环与公共危机治理</title><desc id="desc">公共管理目标与绩效维度，公共政策过程和危机管理四阶段。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}.arr{stroke:#6680a0;stroke-width:3;fill:none}</style></defs>
+  <rect class="bg" width="1000" height="690" rx="24"/><text class="title" x="40" y="58">公共管理｜公共价值、政策与危机治理</text>
+  <rect x="40" y="88" width="920" height="105" rx="16" fill="#e8f2ff"/><text x="65" y="126" class="h">公共管理的关注点</text><text x="65" y="160" class="b">公共事务、公共利益与公共服务；强调依法履责、回应需求与公平可及，公共部门绩效不只看利润。</text>
+  <text x="40" y="236" class="h">公共政策循环</text>
+  <g text-anchor="middle">
+    <rect x="40" y="255" width="140" height="76" rx="12" fill="#dbeafe"/><text x="110" y="286" font-size="16" font-weight="700" fill="#1d4ed8">问题识别</text><text x="110" y="314" class="s">界定公共问题</text>
+    <rect x="200" y="255" width="140" height="76" rx="12" fill="#e8f2ff"/><text x="270" y="286" font-size="16" font-weight="700" fill="#1d4ed8">议程设置</text><text x="270" y="314" class="s">进入决策议程</text>
+    <rect x="360" y="255" width="140" height="76" rx="12" fill="#e8f6ef"/><text x="430" y="286" font-size="16" font-weight="700" fill="#0f766e">政策制定</text><text x="430" y="314" class="s">比较并作决策</text>
+    <rect x="520" y="255" width="140" height="76" rx="12" fill="#fff3df"/><text x="590" y="286" font-size="16" font-weight="700" fill="#b45309">政策执行</text><text x="590" y="314" class="s">配置资源、落实</text>
+    <rect x="680" y="255" width="140" height="76" rx="12" fill="#eeeafe"/><text x="750" y="286" font-size="16" font-weight="700" fill="#6d4ac0">政策评估</text><text x="750" y="314" class="s">看过程与结果</text>
+    <rect x="840" y="255" width="120" height="76" rx="12" fill="#fde8e7"/><text x="900" y="286" font-size="16" font-weight="700" fill="#b42318">反馈调整</text><text x="900" y="314" class="s">修订或延续</text>
+  </g>
+  <g class="arr"><path d="M180 293H192m-7-6 7 6-7 6 M340 293H352m-7-6 7 6-7 6 M500 293H512m-7-6 7 6-7 6 M660 293H672m-7-6 7 6-7 6 M820 293H832m-7-6 7 6-7 6"/><path d="M900 340C900 370 110 370 110 340m-6 7 6-7 6 7"/></g>
+  <text x="40" y="414" class="h">公共危机管理｜先防范，再预警、处置、恢复</text>
+  <g>
+    <rect x="40" y="435" width="215" height="105" rx="14" fill="#e8f6ef"/><text x="147" y="472" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">预防与准备</text><text x="147" y="506" text-anchor="middle" class="s">风险排查、预案、演练</text>
+    <rect x="285" y="435" width="215" height="105" rx="14" fill="#e8f2ff"/><text x="392" y="472" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">监测与预警</text><text x="392" y="506" text-anchor="middle" class="s">监测信息、研判、预警</text>
+    <rect x="530" y="435" width="215" height="105" rx="14" fill="#fff3df"/><text x="637" y="472" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">处置与救援</text><text x="637" y="506" text-anchor="middle" class="s">救援、协调、控制事态</text>
+    <rect x="775" y="435" width="185" height="105" rx="14" fill="#eeeafe"/><text x="867" y="472" text-anchor="middle" font-size="18" font-weight="700" fill="#6d4ac0">恢复与重建</text><text x="867" y="506" text-anchor="middle" class="s">恢复秩序、评估改进</text>
+  </g>
+  <path class="arr" d="M255 487H275m-8-7 8 7-8 7 M500 487H520m-8-7 8 7-8 7 M745 487H765m-8-7 8 7-8 7"/>
+  <rect x="40" y="565" width="920" height="86" rx="15" fill="#53627a"/><text x="65" y="599" font-size="18" font-weight="700" fill="#fff">绩效评价</text><text x="210" y="599" font-size="16" fill="#fff">合法性　·　效率　·　实际效果　·　公平可及　·　服务质量　·　公众满意</text><text x="500" y="632" text-anchor="middle" font-size="15" fill="#e2e8f0">评价应结合公共目标、资源使用、服务结果与公众感受，不由单一数字代替。</text>
+</svg>

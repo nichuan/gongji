@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1120" viewBox="0 0 1080 1120" role="img" aria-labelledby="title desc">
+  <title id="title">公文密级与紧急程度速记卡</title>
+  <desc id="desc">区分保密等级与办理时限，列出国家秘密等级、保密期限上限和普通紧急公文与电报的紧急程度标注。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .h { font-size: 25px; font-weight: 800; }
+      .body { font-size: 20px; }
+      .small { font-size: 16px; fill: #526174; }
+      .badge { font-size: 18px; font-weight: 750; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="1120" rx="28" fill="#f6f8fb" />
+  <text x="54" y="70" class="title">公文密级与紧急程度</text>
+  <text x="56" y="108" class="sub">两个不同维度：保什么密？要求多快办？可同时标注，不能互相替代。</text>
+
+  <rect x="50" y="145" width="470" height="515" rx="22" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" />
+  <rect x="50" y="145" width="470" height="70" rx="22" fill="#1d4ed8" />
+  <path d="M50 193 H520 V215 H50 Z" fill="#1d4ed8" />
+  <text x="82" y="190" class="h white">密级 · 保密要求</text>
+  <text x="82" y="255" class="small">国家秘密等级（由高到低）</text>
+  <rect x="82" y="279" width="406" height="66" rx="14" fill="#ffffff" />
+  <text x="108" y="321" class="badge" fill="#991b1b">绝密</text>
+  <text x="250" y="321" class="body">保密期限上限 30 年</text>
+  <rect x="82" y="358" width="406" height="66" rx="14" fill="#ffffff" />
+  <text x="108" y="400" class="badge" fill="#b45309">机密</text>
+  <text x="250" y="400" class="body">保密期限上限 20 年</text>
+  <rect x="82" y="437" width="406" height="66" rx="14" fill="#ffffff" />
+  <text x="108" y="479" class="badge" fill="#1d4ed8">秘密</text>
+  <text x="250" y="479" class="body">保密期限上限 10 年</text>
+  <text x="82" y="530" class="small">保密期限另有规定的除外；涉密公文应标注份号。</text>
+  <rect x="82" y="550" width="406" height="88" rx="14" fill="#dbeafe" />
+  <text x="105" y="578" class="small">版头示例</text>
+  <text x="302" y="574" class="badge" fill="#1e3a8a">000001</text>
+  <text x="302" y="599" class="badge" fill="#1e3a8a">机密★5年</text>
+  <text x="302" y="624" class="badge" fill="#1e3a8a">加急</text>
+
+  <rect x="560" y="145" width="470" height="515" rx="22" fill="#fff7ed" stroke="#fdba74" stroke-width="2" />
+  <rect x="560" y="145" width="470" height="70" rx="22" fill="#c2410c" />
+  <path d="M560 193 H1030 V215 H560 Z" fill="#c2410c" />
+  <text x="592" y="190" class="h white">紧急程度 · 办理时限</text>
+  <text x="592" y="255" class="small">按载体区分普通紧急公文与电报</text>
+  <rect x="592" y="279" width="406" height="126" rx="16" fill="#ffffff" />
+  <text x="618" y="316" class="badge" fill="#9a3412">普通紧急公文</text>
+  <rect x="618" y="335" width="142" height="47" rx="12" fill="#ffedd5" />
+  <rect x="780" y="335" width="168" height="47" rx="12" fill="#ffedd5" />
+  <text x="689" y="366" text-anchor="middle" class="badge" fill="#9a3412">特急</text>
+  <text x="864" y="366" text-anchor="middle" class="badge" fill="#9a3412">加急</text>
+  <rect x="592" y="423" width="406" height="172" rx="16" fill="#ffffff" />
+  <text x="618" y="462" class="badge" fill="#9a3412">紧急电报</text>
+  <rect x="618" y="482" width="165" height="45" rx="12" fill="#ffedd5" />
+  <rect x="800" y="482" width="166" height="45" rx="12" fill="#ffedd5" />
+  <rect x="618" y="540" width="165" height="45" rx="12" fill="#ffedd5" />
+  <rect x="800" y="540" width="166" height="45" rx="12" fill="#ffedd5" />
+  <text x="700" y="511" text-anchor="middle" class="badge" fill="#9a3412">特提</text>
+  <text x="883" y="511" text-anchor="middle" class="badge" fill="#9a3412">特急</text>
+  <text x="700" y="569" text-anchor="middle" class="badge" fill="#9a3412">加急</text>
+  <text x="883" y="569" text-anchor="middle" class="badge" fill="#9a3412">平急</text>
+  <text x="592" y="632" class="small">特提、平急是电报类别，不直接套用到普通公文。</text>
+
+  <rect x="50" y="693" width="980" height="130" rx="20" fill="#172554" />
+  <text x="82" y="735" class="small" style="fill:#e2e8f0">版头中同时标注时的顺序</text>
+  <rect x="82" y="753" width="220" height="48" rx="12" fill="#dbeafe" />
+  <rect x="422" y="753" width="290" height="48" rx="12" fill="#e0e7ff" />
+  <rect x="832" y="753" width="166" height="48" rx="12" fill="#ffedd5" />
+  <text x="192" y="784" text-anchor="middle" class="badge" fill="#1e3a8a">份号</text>
+  <text x="567" y="784" text-anchor="middle" class="badge" fill="#3730a3">密级和保密期限</text>
+  <text x="915" y="784" text-anchor="middle" class="badge" fill="#9a3412">紧急程度</text>
+  <path d="M314 777 H398 M390 770 L398 777 L390 784
+           M724 777 H808 M800 770 L808 777 L800 784"
+        fill="none" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="50" y="856" width="980" height="180" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="82" y="900" class="h">考场一眼分清</text>
+  <rect x="82" y="922" width="405" height="76" rx="15" fill="#eff6ff" />
+  <text x="108" y="954" class="badge" fill="#1d4ed8">密级</text>
+  <text x="108" y="981" class="body">回答“信息需要保密到什么程度？”</text>
+  <rect x="592" y="922" width="406" height="76" rx="15" fill="#fff7ed" />
+  <text x="618" y="954" class="badge" fill="#c2410c">紧急程度</text>
+  <text x="618" y="981" class="body">回答“文件要求多快送达和办理？”</text>
+
+  <text x="54" y="1081" class="small">依据《保守国家秘密法》第20条、《党政机关公文处理工作条例》第9条及 GB/T 9704—2012。</text>
+</svg>

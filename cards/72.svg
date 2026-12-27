@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+  <title id="title">行政监督的双维度分类</title><desc id="desc">行政系统内部与外部监督主体，以及人大监督同时属于外部监督和权力机关监督。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}</style></defs>
+  <rect class="bg" width="1000" height="680" rx="24"/><text class="title" x="40" y="58">行政监督｜主体性质与分类维度</text>
+  <rect class="card" x="40" y="88" width="445" height="320" rx="18"/><rect class="card" x="515" y="88" width="445" height="320" rx="18"/>
+  <rect x="40" y="88" width="445" height="58" rx="18" fill="#dbeafe"/><rect x="515" y="88" width="445" height="58" rx="18" fill="#fef3c7"/>
+  <text x="262" y="125" text-anchor="middle" class="h" fill="#1d4ed8">行政系统内部监督</text><text x="737" y="125" text-anchor="middle" class="h" fill="#b45309">行政系统外部监督</text>
+  <g class="b"><text x="70" y="185" font-weight="700">上级行政机关</text><text x="245" y="185">层级监督</text><text x="70" y="235" font-weight="700">审计机关</text><text x="245" y="235">专门监督／审计监督</text><text x="70" y="285" font-weight="700">行政复议机关</text><text x="245" y="285">复议监督与行政救济</text><text x="70" y="340" class="s">常见考试口径：审计与复议归入行政系统内部监督</text>
+  <text x="545" y="185" font-weight="700">人大及其常委会</text><text x="730" y="185">权力机关监督</text><text x="545" y="225" font-weight="700">监察委员会</text><text x="730" y="225">国家监察监督</text><text x="545" y="265" font-weight="700">人民法院</text><text x="730" y="265">司法监督</text><text x="545" y="305" font-weight="700">人民检察院</text><text x="730" y="305">法律监督</text><text x="545" y="345" font-weight="700">政协、媒体、公众</text><text x="730" y="345">民主／舆论／社会监督</text></g>
+  <rect x="40" y="430" width="920" height="102" rx="18" fill="#0f766e"/><text x="500" y="470" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">人大监督同时属于两个分类</text><text x="500" y="507" text-anchor="middle" font-size="20" fill="#fff">行政系统外部监督　＋　国家权力机关监督</text>
+  <rect class="card" x="40" y="552" width="920" height="88" rx="16"/><text x="65" y="586" class="h">先看机构性质</text><text x="250" y="586" class="b">人大：权力机关　｜　政府：行政机关　｜　监察委：监察机关</text><text x="250" y="617" class="b">法院：审判机关　｜　检察院：法律监督机关</text>
+  <text x="500" y="662" text-anchor="middle" class="s">“国家机关”不等于“行政机关”；内外部分类与监督主体分类不是互斥选项。</text>
+</svg>

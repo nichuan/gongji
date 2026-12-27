@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 750" role="img" aria-labelledby="title desc">
+  <title id="title">劳动仲裁期限与终局裁决救济</title><desc id="desc">展示两种调解的阶段区别、仲裁时效与裁决期限，以及终局和非终局裁决的救济。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:30px;font-weight:700;fill:#17324d}.h{font-size:19px;font-weight:700;fill:#17324d}.b{font-size:16px;fill:#3e526b}.s{font-size:14px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}.arrow{stroke:#6680a0;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6680a0"/></marker></defs>
+  <rect class="bg" width="1080" height="750" rx="24"/><text class="title" x="42" y="58">劳动争议｜调解阶段、仲裁期限与裁决救济</text>
+  <rect class="card" x="42" y="90" width="996" height="90" rx="16"/>
+  <text class="h" x="72" y="127">两种调解</text>
+  <text class="b" x="270" y="126">申请仲裁前：当事人可选协商或调解，也可直接申请仲裁（第 5 条）</text>
+  <text class="b" x="270" y="155">仲裁裁决前：仲裁庭应先行调解，协议依双方自愿（第 42 条）</text>
+  <g transform="translate(0 110)">
+  <rect class="card" x="42" y="90" width="996" height="90" rx="16"/><text class="h" x="72" y="127">程序时间线</text><text class="b" x="270" y="126">收到申请后 5 日内决定是否受理｜受理后 45 日内裁决</text><text class="s" x="270" y="155">收到申请书副本后 10 日内答辩｜复杂案件经批准最多延长 15 日</text>
+  <rect x="42" y="204" width="996" height="62" rx="14" fill="#e8f2ff"/><text class="h" x="72" y="242">普通仲裁时效：1 年</text><text class="b" x="330" y="242">从知道或应当知道权利被侵害之日起计算；在职追索欠薪有特别规则。</text>
+  <rect class="card" x="42" y="290" width="996" height="68" rx="14"/><text class="h" x="540" y="332" text-anchor="middle">劳动争议诉讼原则上仲裁前置。裁决后按类型和当事人判断救济。</text>
+  <rect x="42" y="382" width="470" height="190" rx="16" fill="#e8f6ef"/><text class="h" x="72" y="420">非终局裁决</text><text class="b" x="72" y="462">劳动者：收到裁决书后 15 日内起诉</text><text class="b" x="72" y="501">用人单位：收到裁决书后 15 日内起诉</text><text class="s" x="72" y="542">双方均走普通起诉救济。</text>
+  <rect x="568" y="382" width="470" height="190" rx="16" fill="#fff3df"/><text class="h" x="598" y="420">终局裁决</text><text class="b" x="598" y="462">劳动者自收到裁决书起 15 日内可以起诉</text><text class="b" x="598" y="501">单位有法定事由，收件后 30 日内可申请撤销</text><text class="s" x="598" y="542">受理撤销申请的法院为仲裁委所在地的中级法院。</text>
+  <text class="s" x="540" y="612" text-anchor="middle">口诀：终局劳动者 15 日起诉、单位 30 日中院申请撤销；非终局双方 15 日起诉。</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">管理学第一课知识地图</title>
+  <desc id="desc">管理者协调资源，通过计划、组织、领导、控制实现组织目标。</desc>
+  <defs><style>
+    text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:32px;font-weight:700;fill:#17324d}
+    .sub{font-size:17px;fill:#52627a}.box{fill:#fff;stroke:#d7e0ec;stroke-width:2}.h{font-size:22px;font-weight:700;fill:#17324d}
+    .b{font-size:18px;fill:#3e526b}.arrow{stroke:#6680a0;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1000" height="520" rx="24"/>
+  <text class="title" x="48" y="60">管理学第一课｜从目标到结果</text>
+  <text class="sub" x="48" y="94">管理者协调人力、物力、信息与时间，推动组织达成目标。</text>
+  <rect class="box" x="48" y="132" width="904" height="95" rx="18"/>
+  <text class="h" x="500" y="172" text-anchor="middle">管理</text>
+  <text class="b" x="500" y="204" text-anchor="middle">计划、组织、领导、控制等活动，协调资源并实现组织目标</text>
+  <rect x="72" y="290" width="196" height="102" rx="16" fill="#e8f2ff"/>
+  <rect x="304" y="290" width="196" height="102" rx="16" fill="#e8f6ef"/>
+  <rect x="536" y="290" width="196" height="102" rx="16" fill="#fff3df"/>
+  <rect x="768" y="290" width="160" height="102" rx="16" fill="#eeeafe"/>
+  <text class="h" x="170" y="331" text-anchor="middle">计划</text><text class="b" x="170" y="364" text-anchor="middle">定目标与方案</text>
+  <text class="h" x="402" y="331" text-anchor="middle">组织</text><text class="b" x="402" y="364" text-anchor="middle">配任务与资源</text>
+  <text class="h" x="634" y="331" text-anchor="middle">领导</text><text class="b" x="634" y="364" text-anchor="middle">沟通与激励</text>
+  <text class="h" x="848" y="331" text-anchor="middle">控制</text><text class="b" x="848" y="364" text-anchor="middle">检查与纠偏</text>
+  <path class="arrow" d="M268 341H296m-7-6 7 6-7 6 M500 341H528m-7-6 7 6-7 6 M732 341H760m-7-6 7 6-7 6"/>
+  <path class="arrow" d="M850 400C850 418 170 418 170 400m-6 7 6-7 6 7"/>
+  <text class="sub" x="500" y="457" text-anchor="middle">控制结果反馈到下一轮计划，形成持续改进</text>
+</svg>

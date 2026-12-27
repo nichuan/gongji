@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="920" viewBox="0 0 1080 920" role="img" aria-labelledby="title desc">
+  <title id="title">宪法法定提议与表决比例速记卡</title>
+  <desc id="desc">区分宪法修改提议、宪法修改通过和普通法律议案通过比例，并强调全体代表为计算基数。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 32px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #536276; }
+      .fraction { font-size: 40px; font-weight: 850; }
+      .label { font-size: 20px; font-weight: 800; }
+      .detail { font-size: 16px; fill: #536276; }
+      .example { font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1080" height="920" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">宪法 · 法定提议与表决比例</text>
+  <text x="56" y="105" class="sub">最重要的两件事：分清比例用语，并始终以全体代表为基数</text>
+
+  <rect x="50" y="150" width="304" height="325" rx="22" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" />
+  <text x="202" y="218" text-anchor="middle" class="fraction" fill="#1d4ed8">1/5 以上</text>
+  <text x="202" y="265" text-anchor="middle" class="label">提出宪法修改</text>
+  <text x="202" y="307" text-anchor="middle" class="detail">全国人大常委会可以提出；</text>
+  <text x="202" y="335" text-anchor="middle" class="detail">也可以由五分之一以上代表提议。</text>
+  <rect x="82" y="379" width="240" height="58" rx="14" fill="#dbeafe" />
+  <text x="202" y="415" text-anchor="middle" class="example">3000 人 → 至少 600 人</text>
+
+  <rect x="388" y="150" width="304" height="325" rx="22" fill="#ecfdf5" stroke="#86efac" stroke-width="2" />
+  <text x="540" y="218" text-anchor="middle" class="fraction" fill="#047857">2/3 以上</text>
+  <text x="540" y="265" text-anchor="middle" class="label">通过宪法修改</text>
+  <text x="540" y="307" text-anchor="middle" class="detail">三分之二以上包含本数；</text>
+  <text x="540" y="335" text-anchor="middle" class="detail">恰好达到三分之二即可通过。</text>
+  <rect x="420" y="379" width="240" height="58" rx="14" fill="#d1fae5" />
+  <text x="540" y="415" text-anchor="middle" class="example">3000 人 → 至少 2000 票</text>
+
+  <rect x="726" y="150" width="304" height="325" rx="22" fill="#fff7ed" stroke="#fdba74" stroke-width="2" />
+  <text x="878" y="218" text-anchor="middle" class="fraction" fill="#c2410c">过半数</text>
+  <text x="878" y="265" text-anchor="middle" class="label">通过法律和其他议案</text>
+  <text x="878" y="307" text-anchor="middle" class="detail">必须严格多于一半；</text>
+  <text x="878" y="335" text-anchor="middle" class="detail">恰好一半不算过半数。</text>
+  <rect x="758" y="379" width="240" height="58" rx="14" fill="#ffedd5" />
+  <text x="878" y="415" text-anchor="middle" class="example">3000 人 → 至少 1501 票</text>
+
+  <rect x="50" y="508" width="980" height="112" rx="18" fill="#172554" />
+  <text x="540" y="552" text-anchor="middle" font-size="21" font-weight="800" fill="#ffffff">统一计算基数：全体全国人大代表</text>
+  <text x="540" y="589" text-anchor="middle" font-size="17" fill="#e7edf5">不是实际出席人数；“以上”含本数，“过半数”不含一半。</text>
+
+  <rect x="50" y="654" width="980" height="188" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="80" y="698" class="label">奇数人数例子：全体 2999 人</text>
+  <text x="80" y="739" font-size="18">普通法律通过票数必须大于 1499.5，最低整数票数是 <tspan font-weight="800" fill="#c2410c">1500 票</tspan>。</text>
+  <text x="80" y="781" class="detail">记算法：过半数 = 总人数向下取半后再加一；达到比例以上 = 比例乘总人数后向上取整。</text>
+  <text x="80" y="816" class="detail">别把“以上”误读成“超过”，也别把普通议案门槛误读为半数以上。</text>
+</svg>

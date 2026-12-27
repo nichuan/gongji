@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+  <title id="title">五种常见组织结构对照</title><desc id="desc">直线制、职能制、直线职能制、事业部制和矩阵制的识别特点。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:20px;font-weight:700;fill:#17324d}.b{font-size:16px;fill:#3e526b}.s{font-size:14px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}</style></defs>
+  <rect class="bg" width="1000" height="640" rx="24"/><text class="title" x="48" y="60">组织结构｜看指挥关系和分工方式</text>
+  <rect class="card" x="48" y="98" width="904" height="88" rx="14"/><text class="h" x="76" y="136">直线制</text><text class="b" x="270" y="132">单一指挥链，权责清楚</text><text class="s" x="270" y="161">专业分工支持较弱</text>
+  <rect class="card" x="48" y="198" width="904" height="88" rx="14"/><text class="h" x="76" y="236">职能制</text><text class="b" x="270" y="232">按专业职能分工</text><text class="s" x="270" y="261">多头指挥风险较高</text>
+  <rect class="card" x="48" y="298" width="904" height="88" rx="14"/><text class="h" x="76" y="336">直线职能制</text><text class="b" x="270" y="332">直线部门统一指挥，职能部门作参谋</text><text class="s" x="270" y="361">兼顾命令统一与专业支持</text>
+  <rect class="card" x="48" y="398" width="904" height="88" rx="14"/><text class="h" x="76" y="436">事业部制</text><text class="b" x="270" y="432">按产品、地区或客户划分</text><text class="s" x="270" y="461">事业部相对独立经营，利于分权</text>
+  <rect class="card" x="48" y="498" width="904" height="88" rx="14"/><text class="h" x="76" y="536">矩阵制</text><text class="b" x="270" y="532">职能线与项目线交叉</text><text class="s" x="270" y="561">跨部门协作，可能有双重领导</text>
+  <text class="s" x="500" y="616" text-anchor="middle">识别题先找：一个上级？多个专业上级？职能只参谋？相对独立事业部？项目双线？</text>
+</svg>

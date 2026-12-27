@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="790" viewBox="0 0 900 790" role="img" aria-labelledby="title desc">
+  <title id="title">社会主义市场经济体制会议时间轴</title>
+  <desc id="desc">1992年确定改革目标，1993年勾画基本框架并强调市场的基础性作用，2013年提出市场的决定性作用和更好发挥政府作用，2019年将该体制纳入社会主义基本经济制度，2024年部署构建高水平社会主义市场经济体制。</desc>
+  <style>
+    text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+    .title { fill: #ffffff; font-size: 38px; font-weight: 700; }
+    .subtitle { fill: #c9dadd; font-size: 24px; }
+    .year { fill: #163e48; font-size: 26px; font-weight: 700; }
+    .meeting { fill: #16313a; font-size: 26px; font-weight: 700; }
+    .detail { fill: #314c55; font-size: 24px; }
+    .focus { fill: #006158; font-weight: 700; }
+  </style>
+
+  <rect width="900" height="790" rx="26" fill="#eff5f4" />
+  <path d="M26 0h848a26 26 0 0 1 26 26v108H0V26A26 26 0 0 1 26 0z" fill="#183c45" />
+  <text x="44" y="57" class="title">社会主义市场经济体制</text>
+  <text x="44" y="103" class="subtitle">会议时间轴</text>
+
+  <path d="M151 210V725" stroke="#9fb9b9" stroke-width="4" fill="none" />
+
+  <g>
+    <text x="43" y="219" class="year">1992</text>
+    <circle cx="151" cy="210" r="9" fill="#396d76" />
+    <rect x="178" y="156" width="684" height="108" rx="16" fill="#ffffff" />
+    <text x="204" y="197" class="meeting">党的十四大</text>
+    <text x="204" y="235" class="detail">确定改革目标：建立社会主义市场经济体制。</text>
+  </g>
+
+  <g>
+    <text x="43" y="350" class="year">1993</text>
+    <circle cx="151" cy="341" r="10" fill="#006158" />
+    <rect x="178" y="276" width="684" height="130" rx="16" fill="#d9ebe6" />
+    <text x="204" y="315" class="meeting">党的十四届三中全会</text>
+    <text x="204" y="350" class="detail">勾画体制的基本框架，强调国家宏观调控下</text>
+    <text x="204" y="383" class="detail">市场对资源配置的<tspan class="focus">基础性作用</tspan>。</text>
+  </g>
+
+  <g>
+    <text x="43" y="492" class="year">2013</text>
+    <circle cx="151" cy="483" r="10" fill="#006158" />
+    <rect x="178" y="418" width="684" height="130" rx="16" fill="#d9ebe6" />
+    <text x="204" y="457" class="meeting">党的十八届三中全会</text>
+    <text x="204" y="492" class="detail">使市场在资源配置中起<tspan class="focus">决定性作用</tspan>，</text>
+    <text x="204" y="525" class="detail">更好发挥政府作用。</text>
+  </g>
+
+  <g>
+    <text x="43" y="623" class="year">2019</text>
+    <circle cx="151" cy="614" r="9" fill="#396d76" />
+    <rect x="178" y="560" width="684" height="108" rx="16" fill="#ffffff" />
+    <text x="204" y="600" class="meeting">党的十九届四中全会</text>
+    <text x="204" y="638" class="detail">将该体制与所有制、分配制度并列为基本经济制度。</text>
+  </g>
+
+  <g>
+    <text x="43" y="734" class="year">2024</text>
+    <circle cx="151" cy="725" r="9" fill="#396d76" />
+    <rect x="178" y="680" width="684" height="90" rx="16" fill="#ffffff" />
+    <text x="204" y="716" class="meeting">党的二十届三中全会</text>
+    <text x="204" y="749" class="detail">部署构建高水平社会主义市场经济体制。</text>
+  </g>
+</svg>

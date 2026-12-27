@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 973" role="img" aria-labelledby="title desc">
+  <title id="title">供求曲线与均衡变化示意</title>
+  <desc id="desc">上图显示价格下降，需求量沿同一条需求曲线增加。下图显示需求曲线左移后，均衡点沿原供给曲线移动到更低的价格和数量。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; fill: #18334d; }
+      .title { font-size: 32px; font-weight: 700; }
+      .heading { font-size: 24px; font-weight: 700; }
+      .label { font-size: 19px; font-weight: 600; }
+      .body { font-size: 20px; }
+      .note { font-size: 18px; fill: #466078; }
+      .card { fill: #fff; stroke: #d7e3ef; stroke-width: 2; }
+      .axis { fill: none; stroke: #536b81; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .guide { fill: none; stroke: #91a5bd; stroke-width: 1.5; stroke-dasharray: 5 5; }
+      .demand { fill: none; stroke: #285fa5; stroke-width: 4; stroke-linecap: round; }
+      .shifted { stroke: #18715a; stroke-dasharray: 9 7; }
+      .supply { fill: none; stroke: #ad542c; stroke-width: 4; stroke-linecap: round; }
+      .move { fill: none; stroke: #285fa5; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .blue-text { fill: #285fa5; }
+      .green-text { fill: #18715a; }
+      .orange-text { fill: #ad542c; }
+    </style>
+  </defs>
+
+  <rect width="760" height="973" rx="28" fill="#f2f6fb"/>
+  <text x="40" y="54" class="title">供求曲线 · 点动与线移</text>
+
+  <rect x="36" y="78" width="688" height="380" rx="20" class="card"/>
+  <text x="66" y="119" class="heading">自身价格变化 · 沿原曲线移动</text>
+  <path d="M112 379H652m-8-6 8 6-8 6 M112 379V160m-6 8 6-8 6 8" class="axis"/>
+  <text x="83" y="155" class="label">价格</text>
+  <text x="654" y="402" class="label" text-anchor="end">数量</text>
+
+  <path d="M112 208H260V379 M112 318H480V379" class="guide"/>
+  <path d="M160 158L580 368" class="demand"/>
+  <text x="588" y="365" class="label blue-text">D</text>
+  <circle cx="260" cy="208" r="6" fill="#285fa5"/>
+  <circle cx="480" cy="318" r="6" fill="#285fa5"/>
+  <text x="258" y="193" class="label blue-text" text-anchor="middle">A</text>
+  <text x="490" y="309" class="label blue-text">B</text>
+  <path d="M305 215L420 272.5m-7-10 7 10-12 1" class="move"/>
+  <text x="66" y="436" class="body">价格下降，沿同一条需求曲线从 A 移到 B，需求量增加。</text>
+
+  <rect x="36" y="480" width="688" height="451" rx="20" class="card"/>
+  <text x="66" y="522" class="heading">需求因素变化 · 重新确定均衡</text>
+  <text x="66" y="552" class="note">例：消费者偏好减弱，需求曲线左移，供给曲线保持原位。</text>
+  <path d="M112 854H652m-8-6 8 6-8 6 M112 854V595m-6 8 6-8 6 8" class="axis"/>
+  <text x="83" y="589" class="label">价格</text>
+  <text x="654" y="879" class="label" text-anchor="end">数量</text>
+
+  <path d="M112 710H380V854 M112 735H330V854" class="guide"/>
+  <path d="M160 600L600 820" class="demand"/>
+  <path d="M130 635L500 820" class="demand shifted"/>
+  <path d="M160 820L600 600" class="supply"/>
+  <path d="M273 665H206m8-6-8 6 8 6" class="move"/>
+  <text x="602" y="832" class="label blue-text">D₀</text>
+  <text x="502" y="832" class="label green-text">D₁</text>
+  <text x="609" y="605" class="label orange-text">S</text>
+
+  <text x="102" y="716" text-anchor="end" class="label">P₀</text>
+  <text x="102" y="741" text-anchor="end" class="label">P₁</text>
+  <text x="330" y="879" text-anchor="middle" class="label">Q₁</text>
+  <text x="380" y="879" text-anchor="middle" class="label">Q₀</text>
+  <circle cx="380" cy="710" r="7" fill="#285fa5" stroke="#fff" stroke-width="2"/>
+  <circle cx="330" cy="735" r="7" fill="#18715a" stroke="#fff" stroke-width="2"/>
+  <text x="388" y="696" class="label blue-text">E₀</text>
+  <text x="320" y="761" text-anchor="end" class="label green-text">E₁</text>
+
+  <text x="66" y="909" class="body">均衡沿供给曲线从 E₀ 移到 E₁，价格和数量都下降。</text>
+  <text x="40" y="955" class="note">示意图只标相对位置，纵轴和横轴均未设数值刻度。</text>
+</svg>

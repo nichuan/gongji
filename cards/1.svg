@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1280" role="img" aria-labelledby="title desc">
+  <title id="title">公文拟制、收文、发文与归档流程速记卡</title>
+  <desc id="desc">并列展示拟制三步、收文七步、发文四步及整理归档，并辨别审核、初审、复核、核发。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 32px; font-weight: 750; }
+      .sub { font-size: 17px; fill: #596579; }
+      .laneTitle { font-size: 20px; font-weight: 700; }
+      .step { font-size: 15px; font-weight: 700; }
+      .detail { font-size: 14px; fill: #475569; }
+      .small { font-size: 14px; fill: #596579; }
+      .bandTitle { font-size: 18px; font-weight: 700; }
+      .band { font-size: 15px; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1120" height="1280" rx="30" fill="#f8fafc"/>
+  <text x="56" y="70" class="title">公文处理流程速记</text>
+  <text x="58" y="104" class="sub">拟制是办理之前的制发程序。公文办理包括收文、发文和整理归档。</text>
+
+  <rect x="56" y="142" width="1008" height="194" rx="20" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="82" y="180" class="laneTitle" fill="#1d4ed8">拟制　起草 → 审核 → 签发</text>
+  <g>
+    <rect x="82" y="202" width="272" height="104" rx="15" fill="#fff" stroke="#93c5fd"/>
+    <text x="105" y="235" class="step" fill="#1d4ed8">起草</text>
+    <text x="105" y="263" class="detail">调查研究、听取意见</text>
+    <text x="105" y="286" class="detail">涉及他部门职权先征求意见</text>
+    <path d="M364 254 H399m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="202" width="272" height="104" rx="15" fill="#fff" stroke="#93c5fd"/>
+    <text x="433" y="235" class="step" fill="#1d4ed8">审核</text>
+    <text x="433" y="263" class="detail">发文机关办公厅（室）负责</text>
+    <text x="433" y="286" class="detail">核理由、政策、协商、文种格式</text>
+    <path d="M692 254 H727m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="738" y="202" width="300" height="104" rx="15" fill="#fff" stroke="#93c5fd"/>
+    <text x="761" y="235" class="step" fill="#1d4ed8">签发</text>
+    <text x="761" y="263" class="detail">机关负责人审批签发</text>
+    <text x="761" y="286" class="detail">联合发文由所有联署机关会签</text>
+  </g>
+
+  <rect x="56" y="360" width="1008" height="310" rx="20" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="82" y="399" class="laneTitle" fill="#0f766e">收文办理　签收 → 登记 → 初审 → 承办 → 传阅 → 催办 → 答复</text>
+  <g>
+    <rect x="82" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="148" y="457" class="step" text-anchor="middle" fill="#0f766e">签收</text>
+    <text x="148" y="485" class="detail" text-anchor="middle">清点核对</text>
+    <text x="148" y="505" class="detail" text-anchor="middle">注明时间</text>
+    <path d="M216 472 H230m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="238" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="304" y="457" class="step" text-anchor="middle" fill="#0f766e">登记</text>
+    <text x="304" y="485" class="detail" text-anchor="middle">记主要信息</text>
+    <path d="M372 472 H386m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="394" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="460" y="457" class="step" text-anchor="middle" fill="#0f766e">初审</text>
+    <text x="460" y="485" class="detail" text-anchor="middle">权限、文种</text>
+    <text x="460" y="505" class="detail" text-anchor="middle">格式、行文</text>
+    <path d="M528 472 H542m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="550" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="616" y="457" class="step" text-anchor="middle" fill="#0f766e">承办</text>
+    <text x="616" y="485" class="detail" text-anchor="middle">分送或落实</text>
+    <text x="616" y="505" class="detail" text-anchor="middle">明确主办部门</text>
+    <path d="M684 472 H698m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="706" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="772" y="457" class="step" text-anchor="middle" fill="#0f766e">传阅</text>
+    <text x="772" y="485" class="detail" text-anchor="middle">掌握去向</text>
+    <path d="M840 472 H854m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="862" y="425" width="132" height="94" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="928" y="457" class="step" text-anchor="middle" fill="#0f766e">催办</text>
+    <text x="928" y="485" class="detail" text-anchor="middle">督促按期办结</text>
+    <path d="M928 521 V543 H282" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <path d="M282 543 V551m-4 -5 4 5 4 -5" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="214" y="558" width="352" height="84" rx="14" fill="#fff" stroke="#5eead4"/>
+    <text x="390" y="591" class="step" text-anchor="middle" fill="#0f766e">答复</text>
+    <text x="390" y="619" class="detail" text-anchor="middle">及时答复来文单位，按需告知相关单位</text>
+    <rect x="602" y="558" width="392" height="84" rx="14" fill="#ccfbf1"/>
+    <text x="798" y="591" class="step" text-anchor="middle" fill="#0f766e">紧急公文</text>
+    <text x="798" y="619" class="detail" text-anchor="middle">明确办理时限，重要或紧急件专人催办</text>
+  </g>
+
+  <rect x="56" y="694" width="1008" height="204" rx="20" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="82" y="733" class="laneTitle" fill="#c2410c">发文办理　复核 → 登记 → 印制 → 核发</text>
+  <g>
+    <rect x="82" y="756" width="214" height="112" rx="14" fill="#fff" stroke="#fdba74"/>
+    <text x="104" y="790" class="step" fill="#c2410c">复核</text>
+    <text x="104" y="818" class="detail">审批手续、内容、文种、格式</text>
+    <text x="104" y="843" class="detail">实质修改报原签批人复审</text>
+    <path d="M298 812 H322m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="330" y="756" width="214" height="112" rx="14" fill="#fff" stroke="#fdba74"/>
+    <text x="352" y="790" class="step" fill="#c2410c">登记</text>
+    <text x="352" y="818" class="detail">发文字号、分送范围</text>
+    <text x="352" y="843" class="detail">印制份数，详细记载</text>
+    <path d="M546 812 H570m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="578" y="756" width="214" height="112" rx="14" fill="#fff" stroke="#fdba74"/>
+    <text x="600" y="790" class="step" fill="#c2410c">印制</text>
+    <text x="600" y="818" class="detail">确保质量和时效</text>
+    <text x="600" y="843" class="detail">涉密件在符合保密要求场所</text>
+    <path d="M794 812 H818m-5 -4 5 4 -5 4" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="826" y="756" width="212" height="112" rx="14" fill="#fff" stroke="#fdba74"/>
+    <text x="848" y="790" class="step" fill="#c2410c">核发</text>
+    <text x="848" y="818" class="detail">检查文字、格式、印刷质量</text>
+    <text x="848" y="843" class="detail">检查后分发</text>
+  </g>
+
+  <rect x="56" y="922" width="1008" height="124" rx="20" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="82" y="962" class="laneTitle" fill="#6d28d9">整理归档</text>
+  <text x="82" y="997" class="detail">需归档的公文和材料及时收齐整理　·　联合办理原件由主办机关归档，相关机关保存复制件　·　履行兼职职务形成的公文由兼职机关归档</text>
+
+  <text x="56" y="1090" class="bandTitle">四个容易混淆的环节</text>
+  <g>
+    <rect x="56" y="1110" width="244" height="112" rx="15" fill="#fff" stroke="#cbd5e1"/>
+    <text x="76" y="1143" class="step" fill="#2563eb">审核</text>
+    <text x="76" y="1173" class="detail">拟制阶段</text>
+    <text x="76" y="1198" class="detail">签发之前</text>
+    <rect x="312" y="1110" width="244" height="112" rx="15" fill="#fff" stroke="#cbd5e1"/>
+    <text x="332" y="1143" class="step" fill="#0f766e">初审</text>
+    <text x="332" y="1173" class="detail">收文阶段</text>
+    <text x="332" y="1198" class="detail">收到来文之后</text>
+    <rect x="568" y="1110" width="244" height="112" rx="15" fill="#fff" stroke="#cbd5e1"/>
+    <text x="588" y="1143" class="step" fill="#c2410c">复核</text>
+    <text x="588" y="1173" class="detail">发文印发之前</text>
+    <text x="588" y="1198" class="detail">实改报原签批人复审</text>
+    <rect x="824" y="1110" width="240" height="112" rx="15" fill="#fff" stroke="#cbd5e1"/>
+    <text x="844" y="1143" class="step" fill="#7c3aed">核发</text>
+    <text x="844" y="1173" class="detail">发文印制之后</text>
+    <text x="844" y="1198" class="detail">检查后再分发</text>
+  </g>
+  <text x="56" y="1255" class="small">依据《党政机关公文处理工作条例》第 18—27 条。此图概括主要流程，具体材料按档案管理规定处理。</text>
+</svg>

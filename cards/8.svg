@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" role="img" aria-labelledby="title desc">
+  <title id="title">公文版式结构示意</title>
+  <desc id="desc">以单页上行请示为例，标出版头的左侧文号与右侧签发人、主体、末页版记以及页码和版心的相对位置。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #1e293b; }
+      .caption { font-size: 16px; fill: #475569; }
+      .dimension { font-size: 16px; font-weight: 600; fill: #1d4ed8; }
+      .line { stroke: #64748b; stroke-width: 1.4; }
+      .tag { font-size: 16px; font-weight: 700; }
+      .sample { font-size: 16px; }
+    </style>
+  </defs>
+  <rect width="720" height="1040" rx="28" fill="#f4f7fb"/>
+  <text x="360" y="53" text-anchor="middle" font-size="31" font-weight="750">公文版式结构</text>
+  <text x="360" y="82" text-anchor="middle" class="caption">单页上行请示 · A4（210 × 297 mm）</text>
+
+  <rect x="98" y="108" width="524" height="741" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="168" y="200" width="389" height="562" fill="none" stroke="#93b4dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <path d="M168 159 H557 M168 153 V165 M557 153 V165
+           M144 108 V200 M138 108 H150 M138 200 H150
+           M98 220 H168 M98 214 V226 M168 214 V226" class="line" fill="none"/>
+  <text x="362" y="149" text-anchor="middle" class="dimension">版心宽 156 mm</text>
+  <text x="156" y="186" class="dimension">天头 37 mm ± 1 mm</text>
+  <text x="133" y="244" text-anchor="middle" class="caption">订口</text>
+
+  <rect x="182" y="223" width="55" height="27" rx="10" fill="#fff1ef"/>
+  <text x="209" y="242" text-anchor="middle" class="tag" style="fill:#a1242b">版头</text>
+  <text x="362" y="309" text-anchor="middle" font-size="27" font-weight="750" style="fill:#a1242b">××市人民政府文件</text>
+  <text x="184" y="354" class="sample">×政发〔2026〕8号</text>
+  <text x="541" y="354" text-anchor="end" class="sample">签发人：张××</text>
+  <line x1="168" y1="368" x2="557" y2="368" stroke="#bd252b" stroke-width="3"/>
+
+  <rect x="182" y="381" width="55" height="27" rx="10" fill="#eff6ff"/>
+  <text x="209" y="400" text-anchor="middle" class="tag" style="fill:#1d4ed8">主体</text>
+  <text x="362" y="437" text-anchor="middle" font-size="21" font-weight="750">××市人民政府关于建设</text>
+  <text x="362" y="466" text-anchor="middle" font-size="21" font-weight="750">非遗展示馆的请示</text>
+  <text x="173" y="500" class="sample">××省人民政府：</text>
+  <text x="204" y="532" class="sample">为改善非遗展示条件，拟建设非遗展示馆。</text>
+  <text x="204" y="557" class="sample">妥否，请批示。</text>
+  <circle cx="442" cy="605" r="58" fill="#fff1ef" fill-opacity=".55" stroke="#bd252b" stroke-width="2"/>
+  <text x="442" y="607" text-anchor="middle" class="sample">××市人民政府</text>
+  <text x="442" y="629" text-anchor="middle" class="sample">2026年3月8日</text>
+
+  <rect x="182" y="668" width="55" height="27" rx="10" fill="#e7f5ee"/>
+  <text x="209" y="687" text-anchor="middle" class="tag" style="fill:#166447">版记</text>
+  <path d="M168 706 H557 M168 762 H557" stroke="#334155" stroke-width="2.4"/>
+  <path d="M168 734 H557" stroke="#64748b" stroke-width="1.2"/>
+  <text x="184" y="725" class="sample">抄送：省文化和旅游厅。</text>
+  <text x="184" y="753" class="sample">××市人民政府办公室</text>
+  <text x="541" y="753" text-anchor="end" class="sample">2026年3月9日印发</text>
+  <text x="541" y="785" text-anchor="end" font-size="16">— 1 —</text>
+  <text x="184" y="785" class="caption">页码在版心之外</text>
+
+  <rect x="127" y="878" width="466" height="112" rx="18" fill="#e3efff"/>
+  <text x="360" y="913" text-anchor="middle" font-size="20" font-weight="700" style="fill:#1e40af">常考尺寸</text>
+  <text x="360" y="944" text-anchor="middle" font-size="19">订口 28 mm ± 1 mm · 版心 156 × 225 mm</text>
+  <text x="360" y="972" text-anchor="middle" font-size="19">一般每面 22 行 · 每行 28 字</text>
+  <text x="360" y="1018" text-anchor="middle" class="caption">要素位置示意 · 具体编排见 GB/T 9704—2012</text>
+</svg>

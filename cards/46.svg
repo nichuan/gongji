@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1010" viewBox="0 0 1080 1010" role="img" aria-labelledby="title desc">
+  <title id="title">宪法国家机关职权分工速记卡</title>
+  <desc id="desc">对比全国人大、全国人大常委会和国家主席的主要职权，突出决定权与发布权的区别。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 32px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #536276; }
+      .head { font-size: 22px; font-weight: 800; }
+      .item { font-size: 17px; }
+      .small { font-size: 16px; fill: #536276; }
+      .tag { font-size: 16px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="1080" height="1010" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">宪法 · 国家机关职权分工</text>
+  <text x="56" y="105" class="sub">区分最高权力机关、常设机关与国家主席依法执行的职权</text>
+
+  <rect x="50" y="144" width="304" height="575" rx="22" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" />
+  <rect x="50" y="144" width="304" height="74" rx="22" fill="#2563eb" />
+  <text x="202" y="191" text-anchor="middle" class="head" fill="#ffffff">全国人大</text>
+  <text x="80" y="263" class="item">修改宪法</text>
+  <text x="80" y="309" class="item">制定、修改基本法律</text>
+  <text x="80" y="355" class="item">决定战争和和平问题</text>
+  <text x="80" y="401" class="item">决定特别行政区设立及制度</text>
+  <text x="80" y="447" class="item">选举国家主席、副主席</text>
+  <text x="80" y="493" class="item">决定国务院总理人选</text>
+  <rect x="78" y="555" width="248" height="116" rx="16" fill="#dbeafe" />
+  <text x="202" y="590" text-anchor="middle" class="tag" fill="#1d4ed8">关键词</text>
+  <text x="202" y="625" text-anchor="middle" class="item">修改 · 基本法律</text>
+  <text x="202" y="653" text-anchor="middle" class="item">国家重大事项</text>
+
+  <rect x="388" y="144" width="304" height="575" rx="22" fill="#ecfdf5" stroke="#86efac" stroke-width="2" />
+  <rect x="388" y="144" width="304" height="74" rx="22" fill="#047857" />
+  <text x="540" y="191" text-anchor="middle" class="head" fill="#ffffff">全国人大常委会</text>
+  <text x="418" y="263" class="item">解释宪法、监督宪法实施</text>
+  <text x="418" y="309" class="item">制定、修改其他法律</text>
+  <text x="418" y="355" class="item">解释法律</text>
+  <text x="418" y="401" class="item">决定特赦</text>
+  <text x="418" y="447" class="item">决定全国或局部动员</text>
+  <text x="418" y="493" class="item">闭会期间按条件决定宣布战争状态</text>
+  <rect x="416" y="555" width="248" height="116" rx="16" fill="#d1fae5" />
+  <text x="540" y="590" text-anchor="middle" class="tag" fill="#047857">关键词</text>
+  <text x="540" y="625" text-anchor="middle" class="item">解释 · 其他法律</text>
+  <text x="540" y="653" text-anchor="middle" class="item">特定事项决定</text>
+
+  <rect x="726" y="144" width="304" height="575" rx="22" fill="#fff7ed" stroke="#fdba74" stroke-width="2" />
+  <rect x="726" y="144" width="304" height="74" rx="22" fill="#c2410c" />
+  <text x="878" y="191" text-anchor="middle" class="head" fill="#ffffff">国家主席</text>
+  <text x="756" y="263" class="item">根据决定公布法律</text>
+  <text x="756" y="309" class="item">根据全国人大决定任命总理</text>
+  <text x="756" y="355" class="item">根据常委会决定发布特赦令</text>
+  <text x="756" y="401" class="item">根据常委会决定发布动员令</text>
+  <text x="756" y="447" class="item">依法宣布战争状态</text>
+  <text x="756" y="493" class="small">职权以宪法规定的决定程序为前提。</text>
+  <rect x="754" y="555" width="248" height="116" rx="16" fill="#ffedd5" />
+  <text x="878" y="590" text-anchor="middle" class="tag" fill="#c2410c">关键词</text>
+  <text x="878" y="625" text-anchor="middle" class="item">公布 · 任命</text>
+  <text x="878" y="653" text-anchor="middle" class="item">发布命令</text>
+
+  <rect x="50" y="751" width="980" height="196" rx="20" fill="#172554" />
+  <text x="82" y="795" font-size="21" font-weight="800" fill="#ffffff">考场区分：谁作决定，谁发布命令？</text>
+  <text x="82" y="838" font-size="18" fill="#e7edf5">特赦、动员：全国人大常委会决定 → 国家主席发布命令。</text>
+  <text x="82" y="876" font-size="18" fill="#e7edf5">国务院总理：国家主席提名 → 全国人大决定 → 国家主席任命。</text>
+  <text x="82" y="915" font-size="16" fill="#bfdbfe">中央军委领导全国武装力量；不要把军事领导权、事项决定权和命令发布权混为一项。</text>
+</svg>

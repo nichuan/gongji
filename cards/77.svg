@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 579" width="960" height="579" role="img" aria-labelledby="title desc">
+<title id="title">商品价值量看社会必要劳动时间</title>
+<desc id="desc">具体劳动和抽象劳动分别对应使用价值和价值。比较个别企业与全社会提高劳动生产率的效果。</desc>
+<rect x="0" y="0" width="960" height="579" rx="0" fill="#f3f6fa"/>
+<rect x="32" y="28" width="6" height="78" rx="3" fill="#2c668d"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="55" y="65" font-size="36" fill="#172d45" font-weight="700" text-anchor="start">商品价值量看社会必要劳动时间</text>
+<text x="56" y="100" font-size="20" fill="#4b637b" font-weight="400" text-anchor="start">先区分劳动的两个方面，再看生产率在什么范围变化</text>
+<rect x="40" y="125" width="430" height="100" rx="16" fill="#e2f2ee"/>
+<text x="64" y="161" font-size="23" fill="#155d53" font-weight="700" text-anchor="start">具体劳动</text>
+<text x="64" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">创造商品的使用价值</text>
+<rect x="490" y="125" width="430" height="100" rx="16" fill="#e5efff"/>
+<text x="514" y="161" font-size="23" fill="#204985" font-weight="700" text-anchor="start">抽象劳动</text>
+<text x="514" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">形成商品的价值</text>
+<rect x="40" y="241" width="880" height="140" rx="16" fill="#fff1dc"/>
+<text x="64" y="277" font-size="23" fill="#81531a" font-weight="700" text-anchor="start">个别劳动生产率提高</text>
+<text x="64" y="309" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">某厂每件耗时从 6 小时降到 4 小时，24 小时产量从 4 件增至 6 件。</text>
+<text x="64" y="339" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">行业标准仍为每件 6 小时，单位商品的社会价值量保持不变。</text>
+<rect x="40" y="395" width="880" height="113" rx="16" fill="#eeeafe"/>
+<text x="64" y="431" font-size="23" fill="#4b3b7b" font-weight="700" text-anchor="start">社会劳动生产率提高</text>
+<text x="64" y="463" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">行业普遍提效，社会必要劳动时间从 6 小时降至 4 小时。</text>
+<text x="64" y="493" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">单位商品价值量下降。</text>
+<text x="42" y="547" font-size="17" fill="#4b637b" font-weight="400" text-anchor="start">价值规律：交换以价值量为基础。价格受供求等因素影响，围绕价值波动。</text>
+</g>
+</svg>

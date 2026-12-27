@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+  <title id="title">历史唯物主义：社会结构与发展动力</title>
+  <desc id="desc">展示社会存在与社会意识、生产力与生产关系、经济基础与上层建筑，以及人民群众的历史作用。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+      .bg{fill:#f5f7fb}.title{font-size:34px;font-weight:700;fill:#172b4d}.sub{font-size:18px;fill:#52627a}
+      .h{font-size:22px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3f5066}.s{font-size:15px;fill:#52627a}
+      .box{fill:#fff;stroke:#dce3ee;stroke-width:2}.arrow{fill:none;stroke:#53627a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .pill{font-size:15px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="920" rx="28"/>
+  <text class="title" x="56" y="66">历史唯物主义｜社会结构与发展动力</text>
+  <text class="sub" x="56" y="101">从物质生活条件理解社会观念、制度变化和历史主体。</text>
+
+  <rect x="56" y="138" width="526" height="152" rx="20" fill="#e8f2ff" stroke="#b6d0f5" stroke-width="2"/>
+  <text class="h" x="86" y="178">社会存在</text>
+  <text class="b" x="86" y="215">物质生活条件：生产方式、地理环境、人口因素</text>
+  <text class="s" x="86" y="252">核心是物质资料生产方式</text>
+
+  <path class="arrow" d="M588 207H688m-8-6 8 6-8 6"/>
+  <text class="s" x="636" y="187" text-anchor="middle">决定</text>
+  <rect x="698" y="138" width="526" height="152" rx="20" fill="#fff4df" stroke="#f1d49d" stroke-width="2"/>
+  <text class="h" x="728" y="178">社会意识</text>
+  <text class="b" x="728" y="215">思想观念、政治法律观点、道德与社会心理</text>
+  <text class="s" x="728" y="252">有相对独立性，并能动地反作用于社会存在</text>
+
+  <text class="h" x="56" y="345">社会基本矛盾｜两组相互作用的关系</text>
+  <rect class="box" x="56" y="370" width="552" height="278" rx="20"/>
+  <text class="h" x="84" y="413">生产力 ↔ 生产关系</text>
+  <rect x="84" y="439" width="216" height="86" rx="14" fill="#eaf7f3"/>
+  <text class="b" x="192" y="474" text-anchor="middle">生产力</text>
+  <text class="s" x="192" y="501" text-anchor="middle">改造自然的能力</text>
+  <rect x="364" y="439" width="216" height="86" rx="14" fill="#f0f6ff"/>
+  <text class="b" x="472" y="474" text-anchor="middle">生产关系</text>
+  <text class="s" x="472" y="501" text-anchor="middle">生产中的经济关系</text>
+  <text class="b" x="84" y="565">生产力的发展状况决定生产关系的要求。</text>
+  <text class="s" x="84" y="599">适应时促进生产力；不适应时会阻碍生产力。</text>
+  <path class="arrow" d="M304 482H355m-8-6 8 6-8 6"/>
+  <path d="M360 505H309m8-6-8 6 8 6" fill="none" stroke="#72879f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect class="box" x="672" y="370" width="552" height="278" rx="20"/>
+  <text class="h" x="700" y="413">经济基础 ↔ 上层建筑</text>
+  <rect x="700" y="439" width="216" height="86" rx="14" fill="#e8f2ff"/>
+  <text class="b" x="808" y="474" text-anchor="middle">经济基础</text>
+  <text class="s" x="808" y="501" text-anchor="middle">占统治地位的生产关系总和</text>
+  <rect x="980" y="439" width="216" height="86" rx="14" fill="#eeeafe"/>
+  <text class="b" x="1088" y="474" text-anchor="middle">上层建筑</text>
+  <text class="s" x="1088" y="501" text-anchor="middle">政治法律制度与观念</text>
+  <text class="b" x="700" y="565">经济基础决定上层建筑。</text>
+  <text class="s" x="700" y="599">适合时巩固相应经济基础。</text>
+  <text class="s" x="700" y="626">服务于先进经济基础时，推动社会进步。</text>
+  <path class="arrow" d="M920 482H971m-8-6 8 6-8 6"/>
+  <path d="M976 505H925m8-6-8 6 8 6" fill="none" stroke="#72879f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="56" y="685" width="1168" height="86" rx="18" fill="#53627a"/>
+  <text class="pill" x="640" y="720" text-anchor="middle">生产力—生产关系 + 经济基础—上层建筑</text>
+  <text class="pill" x="640" y="748" text-anchor="middle">两组矛盾共同构成社会发展的根本动力</text>
+
+  <rect x="56" y="800" width="1168" height="76" rx="18" fill="#eaf7f3" stroke="#b7e2d4" stroke-width="2"/>
+  <text class="h" x="84" y="835">历史主体：人民群众是历史的创造者</text>
+  <text class="s" x="84" y="862">群众实践创造物质、精神财富并推动社会变革；杰出个人能影响历史，但不能替代群众和社会条件。</text>
+</svg>

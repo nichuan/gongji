@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 1080 700" role="img" aria-labelledby="title desc">
+  <title id="title">习近平新时代中国特色社会主义思想核心框架速记卡</title>
+  <desc id="desc">以四张卡片区分十个明确、十四个坚持、十三个方面成就、六个必须坚持的不同定位。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 23px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 16px; fill: #526174; }
+      .tag { font-size: 15px; font-weight: 700; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="700" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">习近平新时代中国特色社会主义思想</text>
+  <text x="56" y="105" class="sub">四组内容内在贯通、有机统一；做题时先辨清各自的考查定位</text>
+
+  <rect x="50" y="134" width="980" height="82" rx="18" fill="#172554" />
+  <text x="540" y="169" text-anchor="middle" class="small white">记忆总纲</text>
+  <text x="540" y="199" text-anchor="middle" class="head white">十个明确 · 十四个坚持 · 十三个方面成就 · 六个必须坚持</text>
+
+  <rect x="50" y="252" width="232" height="300" rx="18" fill="#eff6ff" />
+  <rect x="298" y="252" width="232" height="300" rx="18" fill="#ecfdf5" />
+  <rect x="546" y="252" width="232" height="300" rx="18" fill="#fff7ed" />
+  <rect x="794" y="252" width="236" height="300" rx="18" fill="#f5f3ff" />
+
+  <circle cx="84" cy="291" r="18" fill="#2563eb" />
+  <text x="84" y="297" text-anchor="middle" class="tag white">01</text>
+  <text x="76" y="345" class="head" fill="#1d4ed8">十个明确</text>
+  <text x="76" y="382" class="body">核心内容</text>
+  <text x="76" y="413" class="body">理论框架</text>
+  <line x1="76" y1="440" x2="250" y2="440" stroke="#bfdbfe" stroke-width="2" />
+  <text x="76" y="479" class="small">主要观点与基本精神</text>
+  <text x="76" y="511" class="small">答：思想体系讲什么？</text>
+
+  <circle cx="332" cy="291" r="18" fill="#059669" />
+  <text x="332" y="297" text-anchor="middle" class="tag white">02</text>
+  <text x="324" y="345" class="head" fill="#047857">十四个坚持</text>
+  <text x="324" y="382" class="body">基本方略</text>
+  <text x="324" y="413" class="body">行动原则</text>
+  <line x1="324" y1="440" x2="498" y2="440" stroke="#a7f3d0" stroke-width="2" />
+  <text x="324" y="479" class="small">新时代治国理政方略</text>
+  <text x="324" y="511" class="small">答：坚持和发展怎么做？</text>
+
+  <circle cx="580" cy="291" r="18" fill="#ea580c" />
+  <text x="580" y="297" text-anchor="middle" class="tag white">03</text>
+  <text x="572" y="345" class="head" fill="#c2410c">十三个方面成就</text>
+  <text x="572" y="382" class="body">历史实践总结</text>
+  <text x="572" y="413" class="body">成就与变革</text>
+  <line x1="572" y1="440" x2="746" y2="440" stroke="#fed7aa" stroke-width="2" />
+  <text x="572" y="479" class="small">分领域回顾新时代实践</text>
+  <text x="572" y="511" class="small">答：取得哪些成就？</text>
+
+  <circle cx="828" cy="291" r="18" fill="#7c3aed" />
+  <text x="828" y="297" text-anchor="middle" class="tag white">04</text>
+  <text x="820" y="345" class="head" fill="#6d28d9">六个必须坚持</text>
+  <text x="820" y="382" class="body">世界观与方法论</text>
+  <text x="820" y="413" class="body">立场观点方法</text>
+  <line x1="820" y1="440" x2="1000" y2="440" stroke="#ddd6fe" stroke-width="2" />
+  <text x="820" y="479" class="small">指导认识和改造世界</text>
+  <text x="820" y="511" class="small">答：以什么方法把握？</text>
+
+  <rect x="50" y="584" width="980" height="70" rx="16" fill="#e2e8f0" />
+  <text x="540" y="612" text-anchor="middle" class="body" font-weight="700">速记：框架 · 方略 · 成就 · 方法</text>
+  <text x="540" y="638" text-anchor="middle" class="small">“守正创新”属于六个必须坚持；新发展理念中的“创新”是另一组概念</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="758" viewBox="0 0 840 758" role="img" aria-labelledby="title desc">
+  <title id="title">保险里的逆向选择与道德风险</title>
+  <desc id="desc">签约前，保险公司难以分辨投保人风险。统一保费可能促使低风险人群退出，抬高平均预期赔付。投保后，保险保障可能降低投保人的防范投入，此时难以观察的是行为。</desc>
+  <rect width="840" height="758" rx="28" fill="#f4f8f7"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#132f38">
+    <text x="46" y="69" font-size="39" font-weight="700">保险里的逆向选择与道德风险</text>
+    <text x="48" y="111" font-size="24" fill="#4f6266">签约前看风险类型，签约后看行为变化</text>
+
+    <rect x="36" y="146" width="768" height="370" rx="24" fill="#e3f0ed"/>
+    <text x="63" y="194" font-size="29" font-weight="700" fill="#175e55">签约前 · 逆向选择</text>
+    <text x="63" y="238" font-size="24">保险公司难以分辨投保人的风险类型，因此统一定价。</text>
+
+    <g font-size="21" text-anchor="middle">
+      <rect x="63" y="267" width="211" height="106" rx="13" fill="#ffffff"/>
+      <text x="168.5" y="306" font-weight="700">保费按平均风险收取</text>
+      <text x="168.5" y="342">两类人保费相同</text>
+
+      <rect x="315" y="267" width="210" height="106" rx="13" fill="#ffffff"/>
+      <text x="420" y="306" font-weight="700">低风险者可能退出</text>
+      <text x="420" y="342">高风险者占比上升</text>
+
+      <rect x="566" y="267" width="211" height="106" rx="13" fill="#ffffff"/>
+      <text x="671.5" y="306" font-weight="700">平均预期赔付上升</text>
+      <text x="671.5" y="342">保费可能随之上涨</text>
+    </g>
+    <g fill="none" stroke="#39736e" stroke-width="3">
+      <path d="M280 319 H302 M296 313 L302 319 296 325"/>
+      <path d="M532 319 H554 M548 313 L554 319 548 325"/>
+      <path d="M671 378 V408 H420 V382 M414 388 L420 382 426 388"/>
+    </g>
+    <text x="545" y="445" font-size="22" text-anchor="middle" fill="#175e55">保费越高，可能有更多低风险者退出</text>
+    <text x="63" y="483" font-size="21">缓解方式 · 在投保前核验风险，如健康告知、体检。</text>
+
+    <rect x="36" y="536" width="768" height="186" rx="24" fill="#fff0dc"/>
+    <text x="63" y="586" font-size="29" font-weight="700" fill="#75461c">签约后 · 道德风险</text>
+    <text x="63" y="634" font-size="24">有了保险保障，投保人可能减少难以监督的防范投入。</text>
+    <text x="63" y="685" font-size="21">缓解方式 · 设置免赔额，让投保人承担部分损失。</text>
+  </g>
+</svg>

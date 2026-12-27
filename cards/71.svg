@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">管理的四项基本职能</title><desc id="desc">计划、组织、领导、控制的工作问题与循环关系。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:32px;font-weight:700;fill:#17324d}.h{font-size:23px;font-weight:700;fill:#17324d}.b{font-size:18px;fill:#3e526b}.s{font-size:16px;fill:#52627a}.a{stroke:#6680a0;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+  <rect class="bg" width="1000" height="520" rx="24"/><text class="title" x="48" y="62">四项管理职能｜相互衔接的一轮工作</text>
+  <rect x="60" y="125" width="390" height="128" rx="18" fill="#e8f2ff"/><text class="h" x="90" y="168">计划</text><text class="b" x="90" y="205">目标是什么？怎样达成？</text><text class="s" x="90" y="234">目标、方案、进度和标准</text>
+  <rect x="550" y="125" width="390" height="128" rx="18" fill="#e8f6ef"/><text class="h" x="580" y="168">组织</text><text class="b" x="580" y="205">谁来做？资源如何配置？</text><text class="s" x="580" y="234">分工、职责、人员和资源</text>
+  <rect x="550" y="310" width="390" height="128" rx="18" fill="#fff3df"/><text class="h" x="580" y="353">领导</text><text class="b" x="580" y="390">怎样带动成员行动？</text><text class="s" x="580" y="419">沟通、指导、激励和协调</text>
+  <rect x="60" y="310" width="390" height="128" rx="18" fill="#eeeafe"/><text class="h" x="90" y="353">控制</text><text class="b" x="90" y="390">结果与计划是否一致？</text><text class="s" x="90" y="419">检查偏差并采取纠正措施</text>
+  <path class="a" d="M450 190H540m-8-7 8 7-8 7 M745 253V300m-7-8 7 8 7-8 M550 374H460m8-7-8 7 8 7 M255 310V263m-7 8 7-8 7 8"/>
+  <text class="s" x="500" y="490" text-anchor="middle">法约尔经典五项：计划、组织、指挥、协调、控制</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">新发展格局中的国内国际双循环示意图</title>
+  <desc id="desc">以国内大循环为主体，国内循环与国际循环相互促进，共同构成新发展格局。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 25px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 16px; fill: #526174; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="560" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">新发展格局 · 国内国际双循环</text>
+  <text x="56" y="105" class="sub">主体与关系要一起记：国内大循环为主体，国内国际双循环相互促进</text>
+
+  <circle cx="310" cy="290" r="135" fill="#dbeafe" stroke="#3979d5" stroke-width="3" />
+  <circle cx="310" cy="290" r="105" fill="#ffffff" fill-opacity="0.74" />
+  <text x="310" y="278" text-anchor="middle" class="head" fill="#1d4ed8">国内大循环</text>
+  <rect x="237" y="304" width="146" height="36" rx="18" fill="#2563eb" />
+  <text x="310" y="329" text-anchor="middle" class="body white" font-weight="700">主体</text>
+
+  <circle cx="770" cy="290" r="94" fill="#dcfce7" stroke="#26966b" stroke-width="3" />
+  <circle cx="770" cy="290" r="68" fill="#ffffff" fill-opacity="0.76" />
+  <text x="770" y="298" text-anchor="middle" class="head" fill="#047857">国际循环</text>
+
+  <path d="M420 205 C500 135 625 145 690 222 M670 216 L690 222 L686 202
+           M699 351 C625 437 495 440 422 370 M443 375 L422 370 L429 390"
+        fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="489" y="150" width="130" height="34" rx="17" fill="#ffffff" />
+  <text x="554" y="173" text-anchor="middle" class="small">相互促进</text>
+  <rect x="490" y="405" width="130" height="34" rx="17" fill="#ffffff" />
+  <text x="555" y="428" text-anchor="middle" class="small">相互促进</text>
+
+  <rect x="50" y="480" width="980" height="52" rx="14" fill="#172554" />
+  <text x="540" y="514" text-anchor="middle" class="body white" font-weight="700">以国内大循环为主体 · 国内国际双循环相互促进</text>
+</svg>

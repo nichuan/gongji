@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 570" role="img" aria-labelledby="title desc">
+  <title id="title">经济补偿 N 与代通知金加一的计算基数</title><desc id="desc">N按补偿月数乘前十二个月平均工资；代通知金仅在特定解除中按上一个月工资标准另算。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:30px;font-weight:700;fill:#17324d}.h{font-size:22px;font-weight:700;fill:#17324d}.b{font-size:18px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}.blue{fill:#e8f2ff}.gold{fill:#fff3df}.green{fill:#e8f6ef}</style></defs>
+  <rect class="bg" width="1050" height="570" rx="24"/><text class="title" x="42" y="58">N 与 +1｜先分月数，再分工资基数</text>
+  <rect class="card blue" x="42" y="94" width="465" height="182" rx="18"/><text class="h" x="72" y="137">经济补偿 N</text><text class="b" x="72" y="178">补偿月数 × 前 12 个月平均工资</text><text class="s" x="72" y="216">不足 6 个月：0.5 个月；满 6 个月不足 1 年：1 个月。</text><text class="s" x="72" y="247">工作年限折算规则决定 N，工资基数决定每月金额。</text>
+  <rect class="card gold" x="543" y="94" width="465" height="182" rx="18"/><text class="h" x="573" y="137">代通知金 +1</text><text class="b" x="573" y="178">上一个月工资标准 × 1 个月</text><text class="s" x="573" y="216">仅是《劳动合同法》第 40 条下，</text><text class="s" x="573" y="247">以额外支付 1 个月工资替代提前 30 日书面通知。</text>
+  <rect class="card" x="42" y="302" width="966" height="86" rx="16"/>
+  <text class="h" x="72" y="340">只折算不足一年的零头</text>
+  <text class="b" x="390" y="340">同一单位工作 3 年整、3 年 5 个月、3 年 6 个月</text>
+  <text class="s" x="390" y="370">依次对应 3、3.5、4 个月补偿工资。</text>
+  <rect class="card green" x="42" y="414" width="966" height="112" rx="16"/>
+  <text class="h" x="72" y="453">工作 3 年 5 个月，两种工资各自计算</text>
+  <text class="b" x="72" y="488">前 12 个月平均工资 12,000 元，上月工资标准 16,000 元。</text>
+  <text class="b" x="72" y="514">经济补偿 3.5 × 12,000 = 42,000 元。代通知金 16,000 元，合计 58,000 元。</text>
+  <text class="s" x="525" y="552" text-anchor="middle">先确认是否适用第 40 条，再判断 N 与代通知金是否同时发生。</text>
+</svg>

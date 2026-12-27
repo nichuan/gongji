@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1080" role="img" aria-labelledby="title desc">
+  <title id="title">历史唯物主义｜人生价值与人的本质</title>
+  <desc id="desc">从农技员帮助果农增收、自己获得报酬和成长的例子，区分社会价值与自我价值。</desc>
+  <style>
+    text{font:28px "PingFang SC","Microsoft YaHei",sans-serif;fill:#354960}
+    .h{font-weight:700;font-size:34px;fill:#172b4d}
+    .tag{font-size:25px;font-weight:600;fill:#355f96}
+    .green{fill:#126958}.white{fill:white}
+  </style>
+  <rect width="760" height="1080" rx="28" fill="#f5f7fb"/>
+  <text x="42" y="54" class="tag">历史唯物主义  /  人与社会</text>
+  <text x="40" y="124" class="h" style="font-size:50px">人生价值与人的本质</text>
+  <rect x="32" y="164" width="696" height="230" rx="24" fill="white" stroke="#dce3ee"/>
+  <text x="60" y="218" class="h">怎样理解人的本质？</text>
+  <text x="60" y="268">人的本质在其现实性上是一切社会关系的总和。</text>
+  <text x="60" y="321">社会性　从劳动、家庭等具体关系中理解人。</text>
+  <text x="60" y="366">历史性　这些关系会随历史条件的变化而变化。</text>
+  <text x="44" y="464" class="h">同一位农技员，两种价值怎么看？</text>
+  <rect x="32" y="496" width="696" height="184" rx="24" fill="#e8f2ff" stroke="#b6d0f5"/>
+  <text x="60" y="551" class="h">社会价值</text>
+  <text x="700" y="550" text-anchor="end" class="tag">人生价值的主要方面</text>
+  <text x="60" y="604">看个人为他人和社会作出了什么贡献。</text>
+  <text x="60" y="650">他推广节水灌溉技术，帮果农降低了成本。</text>
+  <rect x="32" y="700" width="696" height="184" rx="24" fill="#e2f5ef" stroke="#acd9ca"/>
+  <text x="60" y="755" class="h">自我价值</text>
+  <text x="700" y="754" text-anchor="end" class="tag green">个人的需要与发展</text>
+  <text x="60" y="808">看个人的合理需要如何得到满足。</text>
+  <text x="60" y="854">他获得劳动报酬，也在实践中提升了技能。</text>
+  <rect x="32" y="904" width="696" height="146" rx="24" fill="#17324d"/>
+  <text x="60" y="957" class="white">两者辩证统一。服务他人能促进个人成长，</text>
+  <text x="60" y="1007" class="white">个人能力的提高又有助于作出更大贡献。</text>
+</svg>

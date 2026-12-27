@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" font-family="PingFang SC, sans-serif" font-size="22" fill="#183451">
+<rect width="880" height="480" rx="24" fill="#f2f6fa"/>
+<text x="40" y="54" font-size="32" font-weight="bold">同一个工作日，为什么看起来每小时都有报酬？</text>
+<text x="40" y="105">计时工资的表象　日工资 200 元 ÷ 8 小时 ＝ 每小时 25 元</text>
+<rect x="40" y="125" width="98" height="56" fill="#405877"/><text x="89" y="161" fill="white" text-anchor="middle">25 元</text><rect x="140" y="125" width="98" height="56" fill="#405877"/><text x="189" y="161" fill="white" text-anchor="middle">25 元</text><rect x="240" y="125" width="98" height="56" fill="#405877"/><text x="289" y="161" fill="white" text-anchor="middle">25 元</text><rect x="340" y="125" width="98" height="56" fill="#405877"/><text x="389" y="161" fill="white" text-anchor="middle">25 元</text><rect x="440" y="125" width="98" height="56" fill="#405877"/><text x="489" y="161" fill="white" text-anchor="middle">25 元</text><rect x="540" y="125" width="98" height="56" fill="#405877"/><text x="589" y="161" fill="white" text-anchor="middle">25 元</text><rect x="640" y="125" width="98" height="56" fill="#405877"/><text x="689" y="161" fill="white" text-anchor="middle">25 元</text><rect x="740" y="125" width="98" height="56" fill="#405877"/><text x="789" y="161" fill="white" text-anchor="middle">25 元</text>
+<text x="40" y="230">价值形成的过程　每小时创造 50 元新价值，劳动力日价值 200 元</text>
+<rect x="40" y="251" width="400" height="89" fill="#097368"/><rect x="440" y="251" width="400" height="89" fill="#9c4821"/>
+<g fill="white" text-anchor="middle"><text x="240" y="285">必要劳动 4 小时</text><text x="240" y="318">再生产劳动力价值 200 元</text><text x="640" y="285">剩余劳动 4 小时</text><text x="640" y="318">创造剩余价值 200 元</text></g>
+<text x="40" y="391" font-weight="bold">工资支付的是劳动力的价格，形式上却像在支付全部劳动的价格。</text>
+<text x="40" y="438" font-size="19">假定工资等于劳动力价值。分段表示价值关系，实际发薪时没有这条分界线。</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc">
+  <title id="title">生产力、生产关系与社会结构要素辨析</title>
+  <desc id="desc">分辨生产力三要素、生产关系三个方面、生产资料、生产方式和经济基础。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+      .bg{fill:#f5f7fb}.title{font-size:32px;font-weight:700;fill:#17324d}.sub{font-size:17px;fill:#56677d}
+      .head{font-size:22px;font-weight:700;fill:#17324d}.body{font-size:18px;fill:#33465f}.small{font-size:15px;fill:#52627a}
+      .panel{fill:#fff;stroke:#d7e0ec;stroke-width:2}.blue{fill:#e8f2ff;stroke:#b5cff1;stroke-width:2}
+      .green{fill:#e8f6ef;stroke:#b7dfca;stroke-width:2}.pill{fill:#53627a}.white{font-size:18px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="620" rx="24"/>
+  <text class="title" x="48" y="58">生产力 × 生产关系｜先分清两组三要素</text>
+  <text class="sub" x="48" y="91">生产力讲人与自然；生产关系讲生产过程中人与人的经济关系。</text>
+  <rect class="blue" x="48" y="124" width="476" height="238" rx="18"/>
+  <text class="head" x="78" y="166">生产力：改造自然的能力</text>
+  <text class="body" x="82" y="214">劳动者　人，能动的主体</text>
+  <text class="body" x="82" y="260">劳动资料　工具及其他物质条件</text>
+  <text class="body" x="82" y="306">劳动对象　劳动作用于其上的对象</text>
+  <text class="small" x="82" y="340">生产工具是衡量生产力发展水平的重要标志。</text>
+  <rect class="green" x="556" y="124" width="476" height="238" rx="18"/>
+  <text class="head" x="586" y="166">生产关系：生产中的经济关系</text>
+  <text class="body" x="590" y="214">生产资料所有制形式</text>
+  <text class="body" x="590" y="260">人们在生产中的地位和相互关系</text>
+  <text class="body" x="590" y="306">产品的分配关系</text>
+  <text class="small" x="590" y="340">所有制形式是生产关系的基础。</text>
+  <rect class="panel" x="48" y="390" width="984" height="106" rx="18"/>
+  <text class="head" x="78" y="431">关联概念</text>
+  <text class="body" x="250" y="431">生产资料 = 劳动资料 + 劳动对象</text>
+  <text class="body" x="250" y="470">生产方式 = 生产力 + 生产关系</text>
+  <rect class="pill" x="48" y="524" width="984" height="62" rx="16"/>
+  <text class="white" x="540" y="552" text-anchor="middle">经济基础 = 一定社会中占统治地位的生产关系总和</text>
+  <text class="white" x="540" y="577" text-anchor="middle">生产工具不是经济基础；生产力也不是经济基础。</text>
+</svg>

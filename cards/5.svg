@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1550" role="img" aria-labelledby="title desc">
+  <title id="title">公文行文关系与权限速记卡</title>
+  <desc id="desc">图示本机关向上、向下及向不相隶属机关行文，并归纳主送抄送、部门权限、多部门协商和越级行文规则。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 32px; font-weight: 750; }
+      .sub { font-size: 17px; fill: #596579; }
+      .boxTitle { font-size: 19px; font-weight: 700; }
+      .body { font-size: 16px; fill: #39465a; }
+      .small { font-size: 14px; fill: #596579; }
+      .label { font-size: 15px; font-weight: 700; }
+      .org { font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1080" height="1550" rx="30" fill="#f8fafc"/>
+  <text x="54" y="68" class="title">先判行文关系，再看主送、抄送与权限</text>
+  <text x="56" y="101" class="sub">判断依据是隶属关系和职权范围。方向示意用于记忆，实际依事项和发文目的确定。</text>
+
+  <rect x="80" y="145" width="350" height="76" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="255" y="191" text-anchor="middle" class="org" fill="#1d4ed8">上级机关</text>
+  <rect x="80" y="322" width="350" height="88" rx="18" fill="#172554"/>
+  <text x="255" y="374" text-anchor="middle" class="org" fill="#fff">本机关</text>
+  <rect x="80" y="526" width="350" height="76" rx="16" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="255" y="572" text-anchor="middle" class="org" fill="#047857">下级机关</text>
+
+  <path d="M188 318 V233 M180 244 L188 233 L196 244" fill="none" stroke="#2563eb"
+        stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="205" y="242" width="260" height="66" rx="14" fill="#fff" stroke="#bfdbfe"/>
+  <text x="225" y="269" class="label" fill="#1d4ed8">上行文</text>
+  <text x="225" y="293" class="small">请示、报告，原则上主送一个</text>
+
+  <path d="M322 414 V514 M314 503 L322 514 L330 503" fill="none" stroke="#0f766e"
+        stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="330" y="429" width="250" height="70" rx="14" fill="#fff" stroke="#a7f3d0"/>
+  <text x="350" y="457" class="label" fill="#047857">下行文</text>
+  <text x="350" y="481" class="small">主送受理机关；重要文抄直接上级</text>
+
+  <rect x="650" y="322" width="350" height="88" rx="18" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <text x="825" y="362" text-anchor="middle" class="org" fill="#6d28d9">不相隶属机关</text>
+  <text x="825" y="389" text-anchor="middle" class="small">行政级别可以不同</text>
+  <path d="M438 366 H640 M629 358 L640 366 L629 374" fill="none" stroke="#7c3aed"
+        stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="468" y="286" width="140" height="54" rx="14" fill="#fff" stroke="#ddd6fe"/>
+  <text x="538" y="320" text-anchor="middle" class="label" fill="#6d28d9">函 · 商洽问答</text>
+
+  <rect x="610" y="478" width="390" height="110" rx="16" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="632" y="511" class="label" fill="#c2410c">上行抄送规则</text>
+  <text x="632" y="542" class="body">按需抄相关上级、同级机关</text>
+  <text x="632" y="569" class="body" font-weight="700">不得抄送下级机关</text>
+
+  <text x="56" y="662" class="boxTitle">行文权限与协商</text>
+  <g>
+    <rect x="56" y="686" width="468" height="178" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="56" y="686" width="468" height="12" rx="6" fill="#2563eb"/>
+    <text x="82" y="731" class="boxTitle" fill="#1d4ed8">部门向下级机关</text>
+    <text x="82" y="765" class="body">可在职权范围内向下级相关部门行文。</text>
+    <text x="82" y="795" class="body">不得向下级党委、政府发布指令性公文。</text>
+    <text x="82" y="827" class="small">办公厅（室）经授权可行文；政府同意的</text>
+    <text x="82" y="849" class="small">审批事项由职能部门发文时须注明已同意。</text>
+
+    <rect x="556" y="686" width="468" height="178" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="556" y="686" width="468" height="12" rx="6" fill="#c2410c"/>
+    <text x="582" y="731" class="boxTitle" fill="#c2410c">涉及多个部门职权</text>
+    <text x="582" y="765" class="body">起草时征求相关部门意见，力求一致。</text>
+    <text x="582" y="795" class="body">未协商一致，不得向下行文。</text>
+    <text x="582" y="827" class="small">擅自行文，上级机关责令纠正或者撤销。</text>
+
+    <rect x="56" y="886" width="468" height="178" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="56" y="886" width="468" height="12" rx="6" fill="#7c3aed"/>
+    <text x="82" y="931" class="boxTitle" fill="#6d28d9">越级与双重领导</text>
+    <text x="82" y="965" class="body">一般不得越级；特殊越级须抄送被越过机关。</text>
+    <text x="82" y="995" class="body">双重领导下，按需要抄送另一个上级机关。</text>
+    <text x="82" y="1037" class="small">先确定应当主送的机关，再判断抄送对象。</text>
+
+    <rect x="556" y="886" width="468" height="178" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="556" y="886" width="468" height="12" rx="6" fill="#0f766e"/>
+    <text x="582" y="931" class="boxTitle" fill="#047857">请示与报告</text>
+    <text x="582" y="965" class="body">请示一文一事；报告不得夹带请示事项。</text>
+    <text x="582" y="995" class="body">转报下级请示须提出倾向性意见。</text>
+    <text x="582" y="1037" class="small">除上级负责人直接交办外，按机关名义报文。</text>
+  </g>
+
+  <rect x="56" y="1096" width="968" height="176" rx="22" fill="#e0f2fe"/>
+  <text x="84" y="1136" class="boxTitle" fill="#075985">快速判断四步</text>
+  <g>
+    <circle cx="110" cy="1190" r="23" fill="#075985"/>
+    <text x="110" y="1197" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+    <text x="146" y="1185" class="body" font-weight="700">看隶属</text>
+    <text x="146" y="1212" class="small">谁向谁发文</text>
+
+    <circle cx="334" cy="1190" r="23" fill="#075985"/>
+    <text x="334" y="1197" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+    <text x="370" y="1185" class="body" font-weight="700">看职权</text>
+    <text x="370" y="1212" class="small">是否有权处理</text>
+
+    <circle cx="566" cy="1190" r="23" fill="#075985"/>
+    <text x="566" y="1197" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+    <text x="602" y="1185" class="body" font-weight="700">定主送</text>
+    <text x="602" y="1212" class="small">主要受理机关</text>
+
+    <circle cx="798" cy="1190" r="23" fill="#075985"/>
+    <text x="798" y="1197" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">4</text>
+    <text x="834" y="1185" class="body" font-weight="700">补抄送</text>
+    <text x="834" y="1212" class="small">依据规则与需要</text>
+  </g>
+  <rect x="56" y="1294" width="968" height="178" rx="20" fill="#fff" stroke="#cbd5e1"/>
+  <text x="84" y="1330" class="boxTitle" fill="#075985">部门相互行文、联合行文与内设机构</text>
+  <text x="84" y="1366" class="body">部门相互行文 · 党委、政府的部门依据各自职权可以相互行文。</text>
+  <text x="84" y="1400" class="body">联合行文 · 同级机关必要时可联合。党委、政府各自职权内的工作不得联合行文。</text>
+  <text x="84" y="1434" class="body">内设机构 · 办公厅（室）属于例外，其余内设机构不得对外正式行文。</text>
+  <text x="56" y="1518" class="small">依据《党政机关公文处理工作条例》第 14—17 条。行文关系按实际隶属关系和职权范围判断。</text>
+</svg>

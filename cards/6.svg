@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 768" width="960" height="768" role="img" aria-labelledby="title desc">
+<title id="title">普通公文与信函格式</title>
+<desc id="desc">对比普通公文与信函格式的首页示意、文号、页码和版记，并提示命令和纪要格式。</desc>
+<rect x="0" y="0" width="960" height="768" rx="0" fill="#f3f6fa"/>
+<rect x="32" y="28" width="6" height="78" rx="3" fill="#2c668d"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="55" y="65" font-size="36" fill="#172d45" font-weight="700" text-anchor="start">普通公文与信函格式</text>
+<text x="56" y="100" font-size="20" fill="#4b637b" font-weight="400" text-anchor="start">先辨首页版式，再判断文号、页码和版记</text>
+<rect x="40" y="124" width="430" height="450" rx="16" fill="#fff"/>
+<rect x="490" y="124" width="430" height="450" rx="16" fill="#fff"/>
+<text x="65" y="158" font-size="24" fill="#172d45" font-weight="700" text-anchor="start">普通公文格式</text>
+<text x="515" y="158" font-size="24" fill="#8e3536" font-weight="700" text-anchor="start">信函格式</text>
+<rect x="150" y="180" width="210" height="262" rx="4" fill="#fff" stroke="#bac9d6"/>
+<rect x="173" y="213" width="164" height="187" rx="0" fill="none" stroke="#e0e7ed"/>
+<text x="255" y="241" font-size="15" fill="#a03136" font-weight="700" text-anchor="middle">××市人民政府文件</text>
+<text x="255" y="263" font-size="12" fill="#172d45" font-weight="400" text-anchor="middle">×府〔2026〕8号</text>
+<rect x="173" y="271" width="164" height="2" rx="0" fill="#a03136"/>
+<text x="330" y="415" font-size="13" fill="#172d45" font-weight="400" text-anchor="end">— 1 —</text>
+<text x="255" y="303" font-size="16" fill="#172d45" font-weight="700" text-anchor="middle">标题</text>
+<rect x="190" y="321" width="128" height="4" rx="2" fill="#cad6e1"/>
+<rect x="190" y="335" width="128" height="4" rx="2" fill="#cad6e1"/>
+<rect x="190" y="349" width="108" height="4" rx="2" fill="#cad6e1"/>
+<rect x="600" y="180" width="210" height="262" rx="4" fill="#fff" stroke="#bac9d6"/>
+<rect x="623" y="213" width="164" height="187" rx="0" fill="none" stroke="#e0e7ed"/>
+<text x="705" y="241" font-size="15" fill="#a03136" font-weight="700" text-anchor="middle">××市人民政府</text>
+<rect x="619" y="250" width="172" height="2.5" rx="0" fill="#a03136"/>
+<rect x="619" y="254" width="172" height="1" rx="0" fill="#a03136"/>
+<text x="786" y="273" font-size="12" fill="#172d45" font-weight="400" text-anchor="end">×府〔2026〕8号</text>
+<rect x="619" y="405" width="172" height="1" rx="0" fill="#a03136"/>
+<rect x="619" y="409" width="172" height="2.5" rx="0" fill="#a03136"/>
+<text x="705" y="303" font-size="16" fill="#172d45" font-weight="700" text-anchor="middle">标题</text>
+<rect x="640" y="321" width="128" height="4" rx="2" fill="#cad6e1"/>
+<rect x="640" y="335" width="128" height="4" rx="2" fill="#cad6e1"/>
+<rect x="640" y="349" width="108" height="4" rx="2" fill="#cad6e1"/>
+<text x="64" y="475" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">文号一般居中，上行文居左空一字。</text>
+<text x="64" y="507" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">单页码靠右，双页码靠左，各空一字。</text>
+<text x="64" y="539" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">版记通常编排印发机关、印发日期。</text>
+<text x="514" y="475" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">文号在第一条红双线下，版心右顶格。</text>
+<text x="514" y="507" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">首页不显示页码。</text>
+<text x="514" y="539" font-size="19" fill="#172d45" font-weight="400" text-anchor="start">末页版记省略印发机关、日期及分隔线。</text>
+<rect x="40" y="590" width="880" height="109" rx="16" fill="#e5efff"/>
+<text x="64" y="626" font-size="23" fill="#204985" font-weight="700" text-anchor="start">其他两种特定格式</text>
+<text x="64" y="658" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">命令（令）：机关标志下空二行排令号，令号下空二行排正文。</text>
+<text x="64" y="688" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">纪要：出席、请假、列席人员名单分别编排。</text>
+<text x="42" y="731" font-size="17" fill="#4b637b" font-weight="400" text-anchor="start">GB/T 9704—2012 第 7.5、10.1—10.3 节 · 普通公文版记页前有空白页时，两页均无页码。</text>
+</g>
+</svg>

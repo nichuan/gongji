@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650" role="img" aria-labelledby="title desc">
+  <title id="title">劳动争议仲裁时效复习卡</title>
+  <desc id="desc">区分普通劳动争议的一年时效、劳动关系存续期间拖欠工资的特殊规则，以及劳动关系终止后的提出期限。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 23px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 16px; fill: #526174; }
+      .key { font-size: 30px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="1080" height="650" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">劳动争议仲裁时效 · 三种情形</text>
+  <text x="56" y="105" class="sub">先辨争议类型，再看起算点；欠薪例外只适用于劳动关系存续期间</text>
+
+  <rect x="50" y="136" width="980" height="142" rx="18" fill="#eff6ff" />
+  <text x="82" y="178" class="head" fill="#1d4ed8">普通劳动争议</text>
+  <text x="82" y="225" class="key" fill="#1d4ed8">1年</text>
+  <text x="228" y="218" class="body">自知道或者应当知道权利被侵害之日起计算</text>
+  <line x1="82" y1="246" x2="978" y2="246" stroke="#93c5fd" stroke-width="2" />
+  <text x="82" y="268" class="small">一般规则</text>
+
+  <text x="54" y="330" class="head">追索拖欠劳动报酬</text>
+  <rect x="50" y="352" width="465" height="190" rx="18" fill="#ecfdf5" />
+  <rect x="565" y="352" width="465" height="190" rx="18" fill="#fff7ed" />
+  <text x="80" y="393" class="small">劳动关系存续期间</text>
+  <text x="80" y="435" class="head" fill="#047857">不受一般1年时效限制</text>
+  <text x="80" y="478" class="body">可申请仲裁追索在职期间欠薪</text>
+  <text x="80" y="515" class="small">注意：这是拖欠劳动报酬的特别规定</text>
+  <text x="595" y="393" class="small">劳动关系终止后</text>
+  <text x="595" y="435" class="head" fill="#c2410c">终止之日起1年内</text>
+  <text x="595" y="478" class="body">提出追索拖欠工资的仲裁申请</text>
+  <text x="595" y="515" class="small">起算点改为劳动关系终止日</text>
+
+  <path d="M515 447 H555" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <path d="M546 438 L556 447 L546 456" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <text x="540" y="582" text-anchor="middle" class="body">口诀：普通1年；在职欠薪不限；离职后1年</text>
+  <text x="540" y="615" text-anchor="middle" class="small">不要把劳动仲裁时效与普通民事诉讼时效混用</text>
+</svg>

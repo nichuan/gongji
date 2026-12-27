@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1060" viewBox="0 0 1080 1060" role="img" aria-labelledby="title desc">
+  <title id="title">科学发展观核心内涵与应试辨析</title>
+  <desc id="desc">归纳科学发展观回答的问题、四项固定定位、全面协调可持续的区别、五个统筹、精神实质和历史节点。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 22px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 15px; fill: #526174; }
+      .key { font-size: 20px; font-weight: 750; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="1060" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">科学发展观 · 核心内涵与辨析</text>
+  <text x="56" y="105" class="sub">固定定位先记准，全面、协调、可持续分别看领域、关系与长远</text>
+
+  <rect x="50" y="132" width="980" height="70" rx="16" fill="#172554" />
+  <text x="540" y="176" text-anchor="middle" class="head white">回答：实现什么样的发展、怎样发展</text>
+
+  <text x="54" y="250" class="head">四项核心内涵</text>
+  <rect x="50" y="270" width="230" height="144" rx="16" fill="#eff6ff" />
+  <rect x="300" y="270" width="230" height="144" rx="16" fill="#ecfdf5" />
+  <rect x="550" y="270" width="230" height="144" rx="16" fill="#fff7ed" />
+  <rect x="800" y="270" width="230" height="144" rx="16" fill="#f5f3ff" />
+  <text x="75" y="308" class="small">第一要义</text>
+  <text x="75" y="352" class="key" fill="#1d4ed8">发展</text>
+  <text x="75" y="387" class="small">推动经济社会发展</text>
+  <text x="325" y="308" class="small">核心立场</text>
+  <text x="325" y="352" class="key" fill="#047857">以人为本</text>
+  <text x="325" y="387" class="small">发展为了人民、依靠人民</text>
+  <text x="575" y="308" class="small">基本要求</text>
+  <text x="575" y="352" class="key" fill="#c2410c">全面协调可持续</text>
+  <text x="575" y="387" class="small">看领域、关系和长远</text>
+  <text x="825" y="308" class="small">根本方法</text>
+  <text x="825" y="352" class="key" fill="#6d28d9">统筹兼顾</text>
+  <text x="825" y="387" class="small">处理发展中的重大关系</text>
+
+  <text x="54" y="465" class="head">“全面、协调、可持续”各看什么</text>
+  <line x1="220" y1="523" x2="860" y2="523" stroke="#94a3b8" stroke-width="2" />
+  <circle cx="220" cy="523" r="8" fill="#2563eb" />
+  <circle cx="540" cy="523" r="8" fill="#0f766e" />
+  <circle cx="860" cy="523" r="8" fill="#c2410c" />
+  <text x="220" y="510" text-anchor="middle" class="key" fill="#1d4ed8">全面</text>
+  <text x="220" y="558" text-anchor="middle" class="body">看发展领域是否完整</text>
+  <text x="540" y="510" text-anchor="middle" class="key" fill="#047857">协调</text>
+  <text x="540" y="558" text-anchor="middle" class="body">看各领域关系是否平衡</text>
+  <text x="860" y="510" text-anchor="middle" class="key" fill="#c2410c">可持续</text>
+  <text x="860" y="558" text-anchor="middle" class="body">看资源环境与长远发展</text>
+
+  <text x="54" y="617" class="head">五个统筹</text>
+  <rect x="50" y="638" width="180" height="92" rx="14" fill="#ffffff" />
+  <rect x="246" y="638" width="180" height="92" rx="14" fill="#ffffff" />
+  <rect x="442" y="638" width="180" height="92" rx="14" fill="#ffffff" />
+  <rect x="638" y="638" width="180" height="92" rx="14" fill="#ffffff" />
+  <rect x="834" y="638" width="196" height="92" rx="14" fill="#ffffff" />
+  <text x="140" y="693" text-anchor="middle" class="body">城乡发展</text>
+  <text x="336" y="693" text-anchor="middle" class="body">区域发展</text>
+  <text x="532" y="680" text-anchor="middle" class="body">经济社会</text>
+  <text x="532" y="707" text-anchor="middle" class="body">发展</text>
+  <text x="728" y="680" text-anchor="middle" class="body">人与自然</text>
+  <text x="728" y="707" text-anchor="middle" class="body">和谐发展</text>
+  <text x="932" y="680" text-anchor="middle" class="body">国内发展和</text>
+  <text x="932" y="707" text-anchor="middle" class="body">对外开放</text>
+
+  <text x="54" y="773" class="head">最鲜明的精神实质</text>
+  <rect x="50" y="793" width="980" height="72" rx="16" fill="#172554" />
+  <text x="170" y="839" text-anchor="middle" class="key white">解放思想</text>
+  <text x="415" y="839" text-anchor="middle" class="key white">实事求是</text>
+  <text x="660" y="839" text-anchor="middle" class="key white">与时俱进</text>
+  <text x="905" y="839" text-anchor="middle" class="key white">求真务实</text>
+
+  <text x="54" y="910" class="head">形成发展</text>
+  <line x1="190" y1="952" x2="890" y2="952" stroke="#94a3b8" stroke-width="3" />
+  <circle cx="220" cy="952" r="9" fill="#2563eb" />
+  <circle cx="540" cy="952" r="9" fill="#0f766e" />
+  <circle cx="860" cy="952" r="9" fill="#c2410c" />
+  <text x="220" y="988" text-anchor="middle" class="body">2003 · 十六届三中全会提出</text>
+  <text x="540" y="988" text-anchor="middle" class="body">2007 · 十七大写入党章</text>
+  <text x="860" y="988" text-anchor="middle" class="body">2012 · 十八大确立指导思想</text>
+  <text x="540" y="1030" text-anchor="middle" class="small">速记：发 · 人 · 全协可 · 统筹；解 · 实 · 与 · 求</text>
+</svg>

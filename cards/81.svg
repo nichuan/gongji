@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">收入性质与三次分配判断速记卡</title>
+  <desc id="desc">先按收入取得依据判断分配方式，再区分初次分配、再分配和第三次分配。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+      .bg{fill:#f5f7fb}.title{font-size:34px;font-weight:700;fill:#172b4d}.sub{font-size:18px;fill:#52627a}
+      .h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:16px;fill:#3f5066}.s{font-size:14px;fill:#52627a}
+      .box{fill:#fff;stroke:#dce3ee;stroke-width:2}.tag{font-size:14px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="900" rx="28"/>
+  <text class="title" x="56" y="66">收入分配｜先看“凭什么得”，再看“在哪一环节”</text>
+  <text class="sub" x="56" y="101">同一个人可以有不同性质的收入；逐笔看取得依据，工资不自动等于按劳分配。</text>
+
+  <rect x="56" y="137" width="1168" height="96" rx="20" fill="#e8f2ff" stroke="#b6d0f5" stroke-width="2"/>
+  <text class="h" x="86" y="177">第一步｜收入依据是什么？</text>
+  <text class="b" x="86" y="208">劳动贡献 · 资本 · 技术 · 土地 · 知识 · 管理 · 数据等生产要素</text>
+
+  <path d="M640 233 V273 M640 273 H333 V300 M640 273 H947 V300" fill="none" stroke="#7d8ca1" stroke-width="2"/>
+  <rect class="box" x="56" y="300" width="552" height="196" rx="20"/>
+  <rect x="56" y="300" width="552" height="48" rx="20" fill="#eaf7f3"/>
+  <text class="h" x="82" y="333">劳动报酬｜再看经济成分与分配机制</text>
+  <text class="b" x="82" y="387">公有制经济中按劳动贡献取得</text>
+  <text class="s" x="82" y="414">典型归类：按劳分配</text>
+  <text class="b" x="82" y="452">典型民企雇员提供劳动取得工资</text>
+  <text class="s" x="82" y="478">典型归类：按劳动要素分配</text>
+
+  <rect class="box" x="672" y="300" width="552" height="196" rx="20"/>
+  <rect x="672" y="300" width="552" height="48" rx="20" fill="#fff4df"/>
+  <text class="h" x="698" y="333">非劳动报酬｜按要素的取得依据判断</text>
+  <text class="b" x="698" y="387">股息、利息 → 资本要素</text>
+  <text class="b" x="698" y="425">专利许可费 → 技术要素</text>
+  <text class="b" x="698" y="463">土地使用权租金 → 土地要素</text>
+
+  <text class="h" x="56" y="552">第二步｜收入经过哪个分配阶段？</text>
+  <rect x="56" y="580" width="360" height="222" rx="20" fill="#e8f2ff" stroke="#b6d0f5" stroke-width="2"/>
+  <text class="h" x="82" y="620">初次分配</text>
+  <text class="b" x="82" y="658">生产经营中按劳动和要素贡献形成</text>
+  <text class="s" x="82" y="697">企业工资 · 股息 · 租金</text>
+  <text class="s" x="82" y="729">最低工资标准调节初次分配。</text>
+
+  <rect x="460" y="580" width="360" height="222" rx="20" fill="#eaf7f3" stroke="#b7e2d4" stroke-width="2"/>
+  <text class="h" x="486" y="620">再分配</text>
+  <text class="b" x="486" y="658">政府通过制度调节收入</text>
+  <text class="s" x="486" y="697">个人所得税 · 社会保障</text>
+  <text class="s" x="486" y="729">转移支付 · 最低生活保障</text>
+
+  <rect x="864" y="580" width="360" height="222" rx="20" fill="#fff4df" stroke="#f1d49d" stroke-width="2"/>
+  <text class="h" x="890" y="620">第三次分配</text>
+  <text class="b" x="890" y="658">社会力量自愿参与公益慈善</text>
+  <text class="s" x="890" y="697">个人或企业自愿捐赠</text>
+  <text class="s" x="890" y="729">发挥补充作用，不等同于政府再分配。</text>
+
+  <rect x="56" y="824" width="1168" height="44" rx="16" fill="#53627a"/>
+  <text class="tag" x="640" y="852" text-anchor="middle">最低工资标准作用于初次分配 · 低保属于再分配 · 自愿慈善捐赠属于第三次分配</text>
+</svg>

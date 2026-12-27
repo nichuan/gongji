@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+  <title id="title">管理幅度与管理层次</title><desc id="desc">其他条件相同时，较小管理幅度通常形成较多层次，较大幅度通常形成较少层次。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:22px;font-weight:700;fill:#17324d}.b{font-size:18px;fill:#3e526b}.s{font-size:15px;fill:#52627a}</style></defs>
+  <rect class="bg" width="1000" height="490" rx="24"/><text class="title" x="48" y="60">管理幅度 × 管理层次｜同规模下通常反向</text>
+  <rect x="55" y="115" width="420" height="250" rx="18" fill="#e8f2ff"/><text class="h" x="265" y="158" text-anchor="middle">较窄的管理幅度</text><text class="b" x="265" y="200" text-anchor="middle">每位管理者直接管的人较少</text><text class="b" x="265" y="244" text-anchor="middle">高耸型结构</text><text class="h" x="265" y="294" text-anchor="middle">层次通常较多</text><text class="s" x="265" y="332" text-anchor="middle">监督较细，信息链条可能较长</text>
+  <rect x="525" y="115" width="420" height="250" rx="18" fill="#e8f6ef"/><text class="h" x="735" y="158" text-anchor="middle">较宽的管理幅度</text><text class="b" x="735" y="200" text-anchor="middle">每位管理者直接管的人较多</text><text class="b" x="735" y="244" text-anchor="middle">扁平型结构</text><text class="h" x="735" y="294" text-anchor="middle">层次通常较少</text><text class="s" x="735" y="332" text-anchor="middle">信息链条较短，协调负担可能增加</text>
+  <rect x="95" y="394" width="810" height="54" rx="14" fill="#fff3df"/><text class="s" x="500" y="428" text-anchor="middle">这是一般关系；组织规模、任务复杂度和人员能力等条件会影响实际设计。</text>
+</svg>

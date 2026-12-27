@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+  <title id="title">领导与控制</title><desc id="desc">专制、民主和放任领导方式，权变观点，控制过程与控制时点。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}.arr{stroke:#6680a0;stroke-width:3;fill:none}</style></defs>
+  <rect class="bg" width="1000" height="650" rx="24"/><text class="title" x="40" y="58">领导与控制｜带动行动，发现偏差</text>
+  <g>
+    <rect x="40" y="90" width="290" height="125" rx="16" fill="#fde8e7"/><text x="65" y="128" class="h">专制型</text><text x="65" y="163" class="b">决策集中，强调命令与服从</text><text x="65" y="192" class="s">行动快；参与空间较少</text>
+    <rect x="355" y="90" width="290" height="125" rx="16" fill="#e8f2ff"/><text x="380" y="128" class="h">民主型</text><text x="380" y="163" class="b">鼓励讨论与成员参与</text><text x="380" y="192" class="s">有利沟通；决策可能较慢</text>
+    <rect x="670" y="90" width="290" height="125" rx="16" fill="#eeeafe"/><text x="695" y="128" class="h">放任型</text><text x="695" y="163" class="b">成员自主空间较大</text><text x="695" y="192" class="s">需考虑成员经验与任务条件</text>
+  </g>
+  <rect x="40" y="230" width="920" height="58" rx="14" fill="#53627a"/><text x="500" y="266" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">权变观点：根据任务、成员与环境选择方式，不存在适用于所有情境的唯一最佳风格</text>
+  <text x="40" y="338" class="h">控制过程</text>
+  <g text-anchor="middle">
+    <rect x="40" y="360" width="210" height="72" rx="12" fill="#e8f2ff"/><text x="145" y="390" font-size="18" font-weight="700" fill="#1d4ed8">确定标准</text><text x="145" y="417" class="s">目标、质量、进度</text>
+    <rect x="280" y="360" width="210" height="72" rx="12" fill="#e8f6ef"/><text x="385" y="390" font-size="18" font-weight="700" fill="#0f766e">衡量绩效</text><text x="385" y="417" class="s">收集实际结果</text>
+    <rect x="520" y="360" width="210" height="72" rx="12" fill="#fff3df"/><text x="625" y="390" font-size="18" font-weight="700" fill="#b45309">比较结果</text><text x="625" y="417" class="s">识别偏差与原因</text>
+    <rect x="760" y="360" width="200" height="72" rx="12" fill="#eeeafe"/><text x="860" y="390" font-size="18" font-weight="700" fill="#6d4ac0">纠正与反馈</text><text x="860" y="417" class="s">调整工作或计划</text>
+  </g>
+  <path class="arr" d="M250 396H270m-8-7 8 7-8 7 M490 396H510m-8-7 8 7-8 7 M730 396H750m-8-7 8 7-8 7"/>
+  <text x="40" y="485" class="h">按发生时点区分控制</text>
+  <g>
+    <rect x="40" y="505" width="290" height="95" rx="14" fill="#e8f2ff"/><text x="185" y="540" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">前馈｜事前预防</text><text x="185" y="574" text-anchor="middle" class="s">开始前检查条件与风险</text>
+    <rect x="355" y="505" width="290" height="95" rx="14" fill="#e8f6ef"/><text x="500" y="540" text-anchor="middle" font-size="19" font-weight="700" fill="#0f766e">同期｜现场纠偏</text><text x="500" y="574" text-anchor="middle" class="s">进行中监测并及时调整</text>
+    <rect x="670" y="505" width="290" height="95" rx="14" fill="#fff3df"/><text x="815" y="540" text-anchor="middle" font-size="19" font-weight="700" fill="#b45309">反馈｜事后改进</text><text x="815" y="574" text-anchor="middle" class="s">结束后分析结果并改进下轮</text>
+  </g>
+  <text x="500" y="630" text-anchor="middle" class="s">控制的目标是帮助计划实现并形成反馈，不是只做事后惩罚。</text>
+</svg>

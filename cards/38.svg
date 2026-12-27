@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 552" width="960" height="552" role="img" aria-labelledby="title desc">
+<title id="title">缓刑的适用条件</title>
+<desc id="desc">刑法第72条、第74条缓刑的门槛、四项实质条件、禁止适用对象及三类应当宣告人员。</desc>
+<rect x="0" y="0" width="960" height="552" rx="0" fill="#f3f6fa"/>
+<rect x="32" y="28" width="6" height="78" rx="3" fill="#2c668d"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="55" y="65" font-size="36" fill="#172d45" font-weight="700" text-anchor="start">缓刑的适用条件</text>
+<text x="56" y="100" font-size="20" fill="#4b637b" font-weight="400" text-anchor="start">刑罚门槛 → 四项条件 → 排除对象 → 宣告方式</text>
+<rect x="40" y="125" width="430" height="113" rx="16" fill="#e5efff"/>
+<text x="64" y="161" font-size="23" fill="#204985" font-weight="700" text-anchor="start">判处的刑罚</text>
+<text x="64" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">拘役，或三年以下有期徒刑</text>
+<text x="64" y="223" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">三年以下含三年</text>
+<rect x="490" y="125" width="430" height="113" rx="16" fill="#fbe9e8"/>
+<text x="514" y="161" font-size="23" fill="#8e3536" font-weight="700" text-anchor="start">两类法定排除</text>
+<text x="514" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">累犯</text>
+<text x="514" y="223" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">犯罪集团的首要分子</text>
+<rect x="40" y="252" width="880" height="113" rx="16" fill="#e2f2ee"/>
+<text x="64" y="288" font-size="23" fill="#155d53" font-weight="700" text-anchor="start">同时符合四项实质条件</text>
+<text x="64" y="320" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">犯罪情节较轻　·　有悔罪表现</text>
+<text x="64" y="350" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">没有再犯罪危险　·　对所居住社区没有重大不良影响</text>
+<rect x="40" y="379" width="880" height="116" rx="16" fill="#fff1dc"/>
+<text x="64" y="415" font-size="23" fill="#81531a" font-weight="700" text-anchor="start">符合条件且无排除情形时</text>
+<text x="64" y="447" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">一般可以宣告缓刑</text>
+<text x="64" y="477" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">不满 18 周岁、怀孕、已满 75 周岁者，应当宣告缓刑</text>
+<text x="42" y="527" font-size="17" fill="#4b637b" font-weight="400" text-anchor="start">刑法第 72、74、99 条 · 判有附加刑的，附加刑仍须执行。</text>
+</g>
+</svg>

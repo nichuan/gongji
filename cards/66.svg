@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+  <title id="title">激励理论：需求层次与双因素</title>
+  <desc id="desc">马斯洛需求层次、赫茨伯格保健因素与激励因素的对照。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}</style></defs>
+  <rect class="bg" width="1000" height="580" rx="24"/><text class="title" x="40" y="58">激励理论｜需求层次与双因素</text>
+  <rect class="card" x="40" y="90" width="410" height="420" rx="18"/><text class="h" x="65" y="130">马斯洛｜五层需求</text>
+  <g font-size="17" fill="#3e526b">
+    <rect x="70" y="155" width="350" height="52" rx="10" fill="#eeeafe"/><text x="90" y="188" font-weight="700">自我实现</text><text x="235" y="188">发挥潜能、实现理想</text>
+    <rect x="70" y="215" width="350" height="52" rx="10" fill="#e8f2ff"/><text x="90" y="248" font-weight="700">尊重</text><text x="235" y="248">认可、荣誉、地位</text>
+    <rect x="70" y="275" width="350" height="52" rx="10" fill="#e8f6ef"/><text x="90" y="308" font-weight="700">社交</text><text x="235" y="308">友谊、归属、团队关系</text>
+    <rect x="70" y="335" width="350" height="52" rx="10" fill="#fff3df"/><text x="90" y="368" font-weight="700">安全</text><text x="235" y="368">稳定、保障、人身安全</text>
+    <rect x="70" y="395" width="350" height="52" rx="10" fill="#fde8e7"/><text x="90" y="428" font-weight="700">生理</text><text x="235" y="428">饮食、睡眠、休息</text>
+  </g>
+  <text class="s" x="245" y="480" text-anchor="middle">低层需求不必完全满足后才出现高层需求</text>
+  <rect class="card" x="475" y="90" width="485" height="420" rx="18"/><text class="h" x="500" y="130">赫茨伯格｜双因素</text>
+  <rect x="500" y="155" width="215" height="290" rx="14" fill="#e8f2ff"/><rect x="730" y="155" width="205" height="290" rx="14" fill="#e8f6ef"/>
+  <text x="607" y="190" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">保健因素</text>
+  <text x="832" y="190" text-anchor="middle" font-size="19" font-weight="700" fill="#0f766e">激励因素</text>
+  <g class="b"><text x="520" y="232">工资待遇</text><text x="520" y="267">工作环境</text><text x="520" y="302">人际关系</text><text x="520" y="337">制度与政策</text><text x="520" y="372">工作保障</text><text x="750" y="232">工作成就</text><text x="750" y="267">获得认可</text><text x="750" y="302">工作责任</text><text x="750" y="337">晋升机会</text><text x="750" y="372">个人成长</text></g>
+  <text x="607" y="420" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">主要减少不满意</text><text x="832" y="420" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">更直接带来满意</text>
+  <rect x="40" y="525" width="920" height="38" rx="12" fill="#53627a"/><text x="500" y="551" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">工资环境保稳定，成就认可促成长｜保健因素满足 ≠ 必然满意</text>
+</svg>

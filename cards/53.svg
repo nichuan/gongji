@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1000" viewBox="0 0 1080 1000" role="img" aria-labelledby="title desc">
+  <title id="title">行政复议与行政诉讼期限复习卡</title>
+  <desc id="desc">从知道行政行为开始，比较申请复议、复议决定、直接起诉及复议后起诉的一般期限和起算点。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 22px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 15px; fill: #526174; }
+      .key { font-size: 28px; font-weight: 800; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="1000" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">行政复议与行政诉讼 · 期限路径</text>
+  <text x="56" y="105" class="sub">从申请到起诉，分别按知悉、受理、送达或届满起算</text>
+
+  <rect x="50" y="132" width="980" height="68" rx="16" fill="#172554" />
+  <text x="540" y="176" text-anchor="middle" class="head white">知道或者应当知道行政行为</text>
+
+  <rect x="50" y="230" width="300" height="200" rx="18" fill="#fff7ed" />
+  <text x="78" y="270" class="small">依法可以直接起诉</text>
+  <text x="78" y="320" class="key" fill="#c2410c">6个月</text>
+  <text x="78" y="361" class="small">自知道或应当知道行政行为的</text>
+  <text x="78" y="387" class="small">内容和实施主体之日起算</text>
+
+  <rect x="390" y="230" width="640" height="200" rx="18" fill="#eff6ff" />
+  <text x="420" y="270" class="small">申请行政复议</text>
+  <text x="420" y="320" class="key" fill="#1d4ed8">60日内</text>
+  <text x="420" y="357" class="body">一般申请期限：从知道或应当知道行政行为起</text>
+  <line x1="420" y1="378" x2="995" y2="378" stroke="#bfdbfe" stroke-width="2" />
+  <text x="420" y="410" class="small">复议前置情形须先复议；其他情形依法可选复议或直接起诉</text>
+
+  <path d="M710 430 V466 M701 456 L710 466 L719 456" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="250" y="470" width="780" height="140" rx="18" fill="#ecfdf5" />
+  <text x="282" y="509" class="small">受理后，复议机关作出决定</text>
+  <text x="282" y="553" class="head" fill="#047857">普通程序 60日</text>
+  <text x="625" y="553" class="head" fill="#047857">简易程序 30日</text>
+  <text x="282" y="585" class="small">普通程序案情复杂的，经批准最多延长30日，并书面告知。</text>
+
+  <path d="M640 610 V648 M640 648 H300 V670 M640 648 H805 V670" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="50" y="670" width="500" height="150" rx="18" fill="#ffffff" />
+  <rect x="580" y="670" width="450" height="150" rx="18" fill="#ffffff" />
+  <text x="80" y="710" class="small">不服复议决定、不予受理或驳回申请决定</text>
+  <text x="80" y="752" class="key" fill="#047857">15日内起诉</text>
+  <text x="80" y="790" class="small">自相应决定书送达之日起</text>
+  <text x="610" y="710" class="small">复议机关逾期未作决定</text>
+  <text x="610" y="752" class="key" fill="#047857">15日内起诉</text>
+  <text x="610" y="790" class="small">从复议期限届满之日起</text>
+
+  <rect x="50" y="855" width="980" height="90" rx="16" fill="#e2e8f0" />
+  <text x="80" y="891" class="body">最长申请或起诉期限从行政行为作出时起算</text>
+  <text x="80" y="920" class="small">因不动产的案件20年，其他案件5年。具体案件还应看特别规定和不动产的法定范围。</text>
+  <text x="50" y="975" class="small">依据 《行政复议法》第20、21、62条，《行政诉讼法》第45、46条，法释〔2026〕3号第2、3、6条</text>
+</svg>

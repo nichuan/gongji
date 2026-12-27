@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1600" role="img" aria-labelledby="title desc">
+  <title id="title">15种法定公文文种速记卡</title>
+  <desc id="desc">按条例顺序列出十五种公文及其识别用途，并比较公告通告公报、通知通报、决定决议命令。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 34px; font-weight: 750; }
+      .sub { font-size: 17px; fill: #596579; }
+      .group { font-size: 14px; font-weight: 700; letter-spacing: 1px; }
+      .num { font-size: 14px; font-weight: 700; }
+      .name { font-size: 21px; font-weight: 700; }
+      .hint { font-size: 16px; fill: #465267; }
+      .section { font-size: 17px; font-weight: 700; }
+      .compare { font-size: 15px; fill: #39465a; }
+      .foot { font-size: 15px; font-weight: 650; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="1600" rx="32" fill="url(#bg)"/>
+  <text x="56" y="72" class="title">15 种法定公文文种</text>
+  <text x="58" y="106" class="sub">按条例顺序记忆适用范围，再结合机关关系与发文目的判断</text>
+  <rect x="56" y="128" width="1008" height="62" rx="16" fill="#172554"/>
+  <text x="560" y="167" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">决决命　公公通　意通通　报请批　议函纪</text>
+
+  <g>
+    <rect x="56" y="220" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="220" width="7" height="108" rx="3" fill="#2563eb"/>
+    <text x="82" y="247" class="group" fill="#2563eb">01　决议</text>
+    <text x="82" y="282" class="name">决议</text>
+    <text x="82" y="309" class="hint">会议讨论通过的重大决策</text>
+
+    <rect x="56" y="344" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="344" width="7" height="108" rx="3" fill="#2563eb"/>
+    <text x="82" y="371" class="group" fill="#2563eb">02　决定</text>
+    <text x="82" y="406" class="name">决定</text>
+    <text x="82" y="433" class="hint">决策部署、奖惩、变更或撤销</text>
+
+    <rect x="56" y="468" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="468" width="7" height="108" rx="3" fill="#2563eb"/>
+    <text x="82" y="495" class="group" fill="#2563eb">03　命令（令）</text>
+    <text x="82" y="530" class="name">命令（令）</text>
+    <text x="82" y="557" class="hint">法规规章、强制措施、衔级、嘉奖</text>
+
+    <rect x="56" y="592" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="592" width="7" height="108" rx="3" fill="#0f766e"/>
+    <text x="82" y="619" class="group" fill="#0f766e">04　公报</text>
+    <text x="82" y="654" class="name">公报</text>
+    <text x="82" y="681" class="hint">公布重要决定或重大事项</text>
+
+    <rect x="56" y="716" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="716" width="7" height="108" rx="3" fill="#0f766e"/>
+    <text x="82" y="743" class="group" fill="#0f766e">05　公告</text>
+    <text x="82" y="778" class="name">公告</text>
+    <text x="82" y="805" class="hint">向国内外宣布重要或法定事项</text>
+
+    <rect x="56" y="840" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="840" width="7" height="108" rx="3" fill="#0f766e"/>
+    <text x="82" y="867" class="group" fill="#0f766e">06　通告</text>
+    <text x="82" y="902" class="name">通告</text>
+    <text x="82" y="929" class="hint">一定范围内应遵守或周知的事项</text>
+
+    <rect x="56" y="964" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="964" width="7" height="108" rx="3" fill="#7c3aed"/>
+    <text x="82" y="991" class="group" fill="#7c3aed">07　意见</text>
+    <text x="82" y="1026" class="name">意见</text>
+    <text x="82" y="1053" class="hint">对重要问题提出见解和处理办法</text>
+
+    <rect x="56" y="1088" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="56" y="1088" width="7" height="108" rx="3" fill="#c2410c"/>
+    <text x="82" y="1115" class="group" fill="#c2410c">08　通知</text>
+    <text x="82" y="1150" class="name">通知</text>
+    <text x="82" y="1177" class="hint">要求执行或周知，批转、转发公文</text>
+  </g>
+
+  <g>
+    <rect x="576" y="220" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="220" width="7" height="108" rx="3" fill="#c2410c"/>
+    <text x="602" y="247" class="group" fill="#c2410c">09　通报</text>
+    <text x="602" y="282" class="name">通报</text>
+    <text x="602" y="309" class="hint">表彰批评、传达精神、告知情况</text>
+
+    <rect x="576" y="344" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="344" width="7" height="108" rx="3" fill="#1d4ed8"/>
+    <text x="602" y="371" class="group" fill="#1d4ed8">10　报告</text>
+    <text x="602" y="406" class="name">报告</text>
+    <text x="602" y="433" class="hint">向上级汇报、反映、回复询问</text>
+
+    <rect x="576" y="468" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="468" width="7" height="108" rx="3" fill="#1d4ed8"/>
+    <text x="602" y="495" class="group" fill="#1d4ed8">11　请示</text>
+    <text x="602" y="530" class="name">请示</text>
+    <text x="602" y="557" class="hint">向上级请求指示或批准</text>
+
+    <rect x="576" y="592" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="592" width="7" height="108" rx="3" fill="#0891b2"/>
+    <text x="602" y="619" class="group" fill="#0891b2">12　批复</text>
+    <text x="602" y="654" class="name">批复</text>
+    <text x="602" y="681" class="hint">答复下级机关请示事项</text>
+
+    <rect x="576" y="716" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="716" width="7" height="108" rx="3" fill="#7c3aed"/>
+    <text x="602" y="743" class="group" fill="#7c3aed">13　议案</text>
+    <text x="602" y="778" class="name">议案</text>
+    <text x="602" y="805" class="hint">政府向同级人大依法提请审议</text>
+
+    <rect x="576" y="840" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="840" width="7" height="108" rx="3" fill="#7c3aed"/>
+    <text x="602" y="867" class="group" fill="#7c3aed">14　函</text>
+    <text x="602" y="902" class="name">函</text>
+    <text x="602" y="929" class="hint">不相隶属机关商洽、问答、审批</text>
+
+    <rect x="576" y="964" width="488" height="108" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="576" y="964" width="7" height="108" rx="3" fill="#64748b"/>
+    <text x="602" y="991" class="group" fill="#64748b">15　纪要</text>
+    <text x="602" y="1026" class="name">纪要</text>
+    <text x="602" y="1053" class="hint">记载会议主要情况和议定事项</text>
+  </g>
+
+  <text x="56" y="1240" class="section">三组高频辨析</text>
+  <g>
+    <rect x="56" y="1262" width="320" height="132" rx="16" fill="#fff" stroke="#cbd5e1"/>
+    <text x="76" y="1293" class="section" fill="#0f766e">公报 · 公告 · 通告</text>
+    <text x="76" y="1324" class="compare">决定 / 重大事项</text>
+    <text x="76" y="1352" class="compare">国内外 / 法定事项</text>
+    <text x="76" y="1380" class="compare">一定范围 / 遵守周知</text>
+
+    <rect x="400" y="1262" width="320" height="132" rx="16" fill="#fff" stroke="#cbd5e1"/>
+    <text x="420" y="1293" class="section" fill="#c2410c">通知 · 通报</text>
+    <text x="420" y="1324" class="compare">执行、周知、转发</text>
+    <text x="420" y="1352" class="compare">表彰、批评、情况精神</text>
+    <text x="420" y="1380" class="compare">先看发文目的</text>
+
+    <rect x="744" y="1262" width="320" height="132" rx="16" fill="#fff" stroke="#cbd5e1"/>
+    <text x="764" y="1293" class="section" fill="#2563eb">决定 · 决议 · 命令</text>
+    <text x="764" y="1324" class="compare">部署处置 / 会议通过</text>
+    <text x="764" y="1352" class="compare">法规强制 / 衔级嘉奖</text>
+    <text x="764" y="1380" class="compare">命令限定法定用途</text>
+  </g>
+
+  <rect x="56" y="1420" width="1008" height="124" rx="20" fill="#e0f2fe"/>
+  <text x="82" y="1458" class="foot" fill="#075985">行文方向速记</text>
+  <text x="82" y="1491" font-size="16" fill="#172033">请示、报告向上　·　批复向下　·　函用于不相隶属机关　·　意见方向随对象调整</text>
+  <text x="82" y="1521" font-size="14" fill="#596579">法定范围详见对应笔记。顺序口诀只用于记忆条例列举次序。</text>
+</svg>

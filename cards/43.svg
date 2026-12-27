@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1010" viewBox="0 0 1280 1010" role="img" aria-labelledby="title desc">
+  <title id="title">劳动合同解除与经济补偿决策速记卡</title>
+  <desc id="desc">按提出方和法律依据区分劳动者辞职、单位过失辞退、无过失辞退、经济性裁员和违法解除的补偿后果。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .bg { fill: #f5f7fb; }
+      .title { font-size: 34px; font-weight: 800; fill: #172b4d; }
+      .sub { font-size: 19px; fill: #52627a; }
+      .h { font-size: 23px; font-weight: 750; fill: #17324d; }
+      .b { font-size: 19px; font-weight: 650; fill: #263e5a; }
+      .s { font-size: 17px; fill: #52627a; }
+      .box { fill: #fff; stroke: #dce3ee; stroke-width: 2; }
+      .tag { font-size: 17px; font-weight: 650; fill: #fff; }
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="1010" rx="28"/>
+  <text class="title" x="56" y="66">劳动合同解除｜先看提出方，再对条文和后果</text>
+  <text class="sub" x="56" y="101">先判断是谁提出和适用条款，再计算经济补偿、代通知金或赔偿金。</text>
+
+  <rect class="box" x="56" y="137" width="560" height="335" rx="20"/>
+  <rect x="56" y="137" width="560" height="50" rx="20" fill="#e8f2ff"/>
+  <text class="h" x="82" y="171">劳动者提出</text>
+  <text class="b" x="82" y="222">个人原因辞职｜第37条</text>
+  <text class="s" x="82" y="249">一般提前30日书面通知。试用期提前3日通知。</text>
+  <text class="s" x="82" y="274">通常无经济补偿。</text>
+  <line x1="82" y1="296" x2="588" y2="296" stroke="#dce3ee" stroke-width="2"/>
+  <text class="b" x="82" y="332">因单位违法解除｜第38条</text>
+  <text class="s" x="82" y="359">欠薪、欠缴社保等法定情形，通常支付N。</text>
+  <text class="s" x="82" y="384">暴力强迫或危及人身安全时可立即解除，</text>
+  <text class="s" x="82" y="409">无须事先告知。</text>
+
+  <rect class="box" x="664" y="137" width="560" height="335" rx="20"/>
+  <rect x="664" y="137" width="560" height="50" rx="20" fill="#fff4df"/>
+  <text class="h" x="690" y="171">用人单位提出</text>
+  <text class="b" x="690" y="222">过失性辞退｜第39条</text>
+  <text class="s" x="690" y="249">符合第39条的法定情形，一般无N或30日预告要求。</text>
+  <line x1="690" y1="270" x2="1196" y2="270" stroke="#dce3ee" stroke-width="2"/>
+  <text class="b" x="690" y="307">无过失辞退｜第40条</text>
+  <text class="s" x="690" y="334">符合法定条件时，提前30日书面通知，</text>
+  <text class="s" x="690" y="359">或额外付1个月工资。两种方式均须付N。</text>
+  <line x1="690" y1="379" x2="1196" y2="379" stroke="#dce3ee" stroke-width="2"/>
+  <text class="b" x="690" y="414">经济性裁员｜第41条</text>
+  <text class="s" x="690" y="441">符合法定事由、人数及程序要求，依法支付N。</text>
+
+  <rect x="56" y="500" width="1168" height="92" rx="20" fill="#fff1ef" stroke="#f2c4bd" stroke-width="2"/>
+  <text class="h" x="84" y="539">特别保护｜第42条</text>
+  <text class="s" x="84" y="570">第42条情形限制第40、41条解除。合同期满时，按第45条判断是否续延。</text>
+
+  <text class="h" x="56" y="647">三个金额记号</text>
+  <rect x="56" y="672" width="356" height="166" rx="20" fill="#e8f2ff" stroke="#b6d0f5" stroke-width="2"/>
+  <text class="h" x="82" y="712">N｜经济补偿</text>
+  <text class="b" x="82" y="749">按工龄折算补偿月数</text>
+  <text class="s" x="82" y="780">满1年计1个月。满6个月不足1年</text>
+  <text class="s" x="82" y="805">计1个月；不足6个月计半个月工资。</text>
+
+  <rect x="462" y="672" width="356" height="166" rx="20" fill="#eaf7f3" stroke="#b7e2d4" stroke-width="2"/>
+  <text class="h" x="488" y="712">+1｜代通知金</text>
+  <text class="b" x="488" y="749">只对应第40条的替代通知选择</text>
+  <text class="s" x="488" y="780">按劳动者上一个月的工资标准，</text>
+  <text class="s" x="488" y="805">额外支付1个月并代替预告。</text>
+
+  <rect x="868" y="672" width="356" height="166" rx="20" fill="#eeeafe" stroke="#c9c1f1" stroke-width="2"/>
+  <text class="h" x="894" y="712">2N｜违法解除赔偿金</text>
+  <text class="b" x="894" y="749">劳动者要求且能够继续履行时</text>
+  <text class="s" x="894" y="780">继续履行。其余情形支付经济</text>
+  <text class="s" x="894" y="805">补偿标准二倍的赔偿金。</text>
+
+  <rect x="56" y="866" width="1168" height="86" rx="18" fill="#53627a"/>
+  <text class="tag" x="640" y="901" text-anchor="middle">依第36条协商解除时，若由用人单位提出并协商一致，依法支付N。</text>
+  <text class="tag" x="640" y="928" text-anchor="middle">固定期限合同到期时，另按第44—46条判断终止和补偿。</text>
+</svg>

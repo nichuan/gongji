@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="505" viewBox="0 0 840 505" role="img" aria-labelledby="title desc">
+  <title id="title">橄榄型收入分配结构</title>
+  <desc id="desc">收入群体结构示意。中等收入群体占比较大，低收入和高收入群体占比较小。宽度仅表示目标结构，不对应统计比例。</desc>
+  <rect width="840" height="505" rx="24" fill="#f3f7fa"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#18354a">
+    <text x="44" y="62" font-size="38" font-weight="700">橄榄型收入分配结构</text>
+    <text x="44" y="102" font-size="23" fill="#385569">中间大、两头小，图中宽度为目标结构示意。</text>
+    <rect x="34" y="127" width="772" height="342" rx="16" fill="#fff"/>
+    <path d="M244 152 C279 184 383 227 383 298 C383 369 279 412 244 444 C209 412 105 369 105 298 C105 227 209 184 244 152Z" fill="#b6dfd2" stroke="#6da28f" stroke-width="2"/>
+    <path d="M161 227 H327 M161 369 H327" stroke="#fff" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M287 198 H447 M384 298 H447 M287 400 H447" fill="none" stroke="#698796" stroke-width="2"/>
+    <g text-anchor="middle" font-size="22" fill="#194e41">
+      <text x="244" y="212">高收入</text>
+      <text x="244" y="307" font-size="27" font-weight="700">中等收入</text>
+      <text x="244" y="394">低收入</text>
+    </g>
+    <text x="466" y="205" font-size="25">合理调节过高收入</text>
+    <text x="466" y="307" font-size="28" font-weight="700" fill="#185c4d">扩大中等收入群体</text>
+    <text x="466" y="408" font-size="25">增加低收入群体收入</text>
+  </g>
+</svg>

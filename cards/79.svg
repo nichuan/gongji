@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">市场失灵：类型与治理速记卡</title>
+  <desc id="desc">按外部性、公共物品、信息不对称和垄断识别市场失灵，并将问题匹配到治理工具。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+      .bg{fill:#f5f7fb}.title{font-size:34px;font-weight:700;fill:#172b4d}.sub{font-size:18px;fill:#52627a}
+      .h{font-size:22px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3f5066}.s{font-size:15px;fill:#52627a}
+      .box{fill:#fff;stroke:#dce3ee;stroke-width:2}.tag{font-size:14px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="900" rx="28"/>
+  <text class="title" x="56" y="66">市场失灵｜先识别机制，再匹配治理</text>
+  <text class="sub" x="56" y="101">外部影响、消费属性、信息差和市场势力，都可能使资源配置偏离有效结果。</text>
+
+  <rect class="box" x="56" y="137" width="566" height="265" rx="20"/>
+  <rect x="56" y="137" width="566" height="52" rx="20" fill="#e8f2ff"/>
+  <text class="h" x="82" y="173">01  外部性｜第三方影响未计入</text>
+  <text class="b" x="82" y="225">负外部性：私人成本低于社会成本</text>
+  <text class="s" x="82" y="253">例：排污成本转给周边居民 → 活动可能偏多</text>
+  <text class="b" x="82" y="292">正外部性：私人收益低于社会收益</text>
+  <text class="s" x="82" y="320">例：接种降低传播风险 → 活动可能偏少</text>
+  <rect x="82" y="348" width="500" height="34" rx="17" fill="#53627a"/>
+  <text class="tag" x="332" y="371" text-anchor="middle">治理：收费、标准、补贴或公共供给</text>
+
+  <rect class="box" x="658" y="137" width="566" height="265" rx="20"/>
+  <rect x="658" y="137" width="566" height="52" rx="20" fill="#eaf7f3"/>
+  <text class="h" x="684" y="173">02  公共物品｜难排他，消费非竞争</text>
+  <text class="b" x="684" y="225">纯公共物品（如国防）：难排他且无竞争。</text>
+  <text class="s" x="684" y="253">容易搭便车，造成市场供给不足。</text>
+  <text class="b" x="684" y="292">公共资源（如开放捕捞的鱼群）：难排他但有竞争。</text>
+  <text class="s" x="684" y="320">开放使用时，容易被过度使用。</text>
+  <rect x="684" y="348" width="500" height="34" rx="17" fill="#53627a"/>
+  <text class="tag" x="934" y="371" text-anchor="middle">公共物品保供给 · 公共资源管使用</text>
+
+  <rect class="box" x="56" y="426" width="566" height="265" rx="20"/>
+  <rect x="56" y="426" width="566" height="52" rx="20" fill="#fff4df"/>
+  <text class="h" x="82" y="462">03  信息不对称｜交易双方信息不同</text>
+  <text class="b" x="82" y="516">交易前：隐藏类型 → 逆向选择</text>
+  <text class="s" x="82" y="544">例如保险公司难辨风险，低风险者可能退出。</text>
+  <text class="b" x="82" y="583">交易后：隐藏行为 → 道德风险</text>
+  <text class="s" x="82" y="611">例如投保后减少难以监督的防范投入。</text>
+  <rect x="82" y="637" width="500" height="34" rx="17" fill="#53627a"/>
+  <text class="tag" x="332" y="660" text-anchor="middle">治理：披露、核验、监督与激励约束</text>
+
+  <rect class="box" x="658" y="426" width="566" height="265" rx="20"/>
+  <rect x="658" y="426" width="566" height="52" rx="20" fill="#eeeafe"/>
+  <text class="h" x="684" y="462">04  垄断｜市场势力影响价格与产量</text>
+  <text class="b" x="684" y="523">典型模型：价格高于竞争水平，产量偏低</text>
+  <text class="s" x="684" y="558">注意题干是否说明市场势力、进入壁垒或限制竞争。</text>
+  <text class="b" x="684" y="601">治理重点：维护竞争秩序与公共利益</text>
+  <rect x="684" y="637" width="500" height="34" rx="17" fill="#53627a"/>
+  <text class="tag" x="934" y="660" text-anchor="middle">治理：反垄断、竞争政策与行业监管</text>
+
+  <rect x="56" y="722" width="1168" height="118" rx="20" fill="#fff1ef" stroke="#f2c4bd" stroke-width="2"/>
+  <text class="h" x="84" y="763">治理边界</text>
+  <text class="b" x="84" y="797">政府干预可以弥补部分市场失灵，但政策也受信息、激励和行政成本影响；还要判断干预效果。</text>
+  <text class="s" x="84" y="823">题干强调逐利动机，可看市场调节的自发性；强调信息不足、跟风和调整滞后，再看盲目性或滞后性。</text>
+</svg>

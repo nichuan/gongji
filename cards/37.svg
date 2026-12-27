@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="900" viewBox="0 0 1080 900" role="img" aria-labelledby="title desc">
+  <title id="title">数罪并罚：漏罪与新罪复习卡</title>
+  <desc id="desc">对照判决宣告前漏罪的先并后减、宣告后执行完毕前新罪的先减后并，并展示8年、已执行5年、新罪4年的计算例子。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 23px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 16px; fill: #526174; }
+      .key { font-size: 22px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="1080" height="900" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">数罪并罚 · 漏罪与新罪的顺序</text>
+  <text x="56" y="105" class="sub">刑罚执行完毕前发现漏罪或又犯新罪时，按原判宣告前后判断</text>
+
+  <rect x="50" y="136" width="475" height="410" rx="20" fill="#eff6ff" />
+  <rect x="555" y="136" width="475" height="410" rx="20" fill="#fff7ed" />
+  <text x="82" y="180" class="head" fill="#1d4ed8">漏罪：先并后减</text>
+  <text x="82" y="216" class="small">原判宣告前已实施，刑罚执行完毕前发现</text>
+  <rect x="82" y="248" width="411" height="70" rx="14" fill="#ffffff" />
+  <text x="287" y="292" text-anchor="middle" class="key">原判刑罚 + 漏罪刑罚</text>
+  <path d="M287 318 V348" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <path d="M278 338 L287 348 L296 338" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="82" y="354" width="411" height="70" rx="14" fill="#ffffff" />
+  <text x="287" y="398" text-anchor="middle" class="body">依一般规则决定执行刑期</text>
+  <path d="M287 424 V454" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <path d="M278 444 L287 454 L296 444" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="82" y="460" width="411" height="56" rx="14" fill="#dbeafe" />
+  <text x="287" y="496" text-anchor="middle" class="body">再扣除已经执行的刑期</text>
+
+  <text x="587" y="180" class="head" fill="#c2410c">新罪：先减后并</text>
+  <text x="587" y="216" class="small">原判决宣告后、刑罚执行完毕前又实施</text>
+  <rect x="587" y="248" width="411" height="70" rx="14" fill="#ffffff" />
+  <text x="792" y="292" text-anchor="middle" class="key">原判刑罚 − 已执行部分</text>
+  <path d="M792 318 V348" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <path d="M783 338 L792 348 L801 338" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="587" y="354" width="411" height="70" rx="14" fill="#ffffff" />
+  <text x="792" y="398" text-anchor="middle" class="body">剩余刑期 + 新罪刑罚</text>
+  <path d="M792 424 V454" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <path d="M783 444 L792 454 L801 444" stroke="#64748b" stroke-width="2.5" fill="none" />
+  <rect x="587" y="460" width="411" height="56" rx="14" fill="#ffedd5" />
+  <text x="792" y="496" text-anchor="middle" class="body">依一般规则决定执行刑期</text>
+
+  <rect x="50" y="580" width="980" height="220" rx="20" fill="#ffffff" />
+  <text x="82" y="625" class="head">新罪计算例</text>
+  <text x="82" y="670" class="body">原判8年，已执行5年；执行完毕前又犯新罪，判4年。</text>
+  <text x="82" y="714" class="key" fill="#c2410c">先算剩余3年，再把3年与4年并罚</text>
+  <text x="82" y="754" class="body">依法决定的执行刑期为4年至7年，包括4年和7年。</text>
+  <text x="540" y="850" text-anchor="middle" class="head">口诀：漏罪先并后减 · 新罪先减后并</text>
+</svg>

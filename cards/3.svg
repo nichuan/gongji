@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" role="img" aria-labelledby="title desc">
+  <title id="title">公文撤销与废止效力时间线</title>
+  <desc id="desc">对照公文被撤销时自始无效和被废止时自废止之日起失效，并区分文件效力和载体处置。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 30px; font-weight: 750; }
+      .sub { font-size: 16px; fill: #596579; }
+      .head { font-size: 21px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 700; }
+      .body { font-size: 16px; fill: #475569; }
+      .small { font-size: 14px; fill: #596579; }
+    </style>
+  </defs>
+  <rect width="980" height="720" rx="28" fill="#f8fafc"/>
+  <text x="48" y="64" class="title">公文效力时间线</text>
+  <text x="50" y="97" class="sub">先问何时失效，再分清公文效力与公文载体是否保存。</text>
+
+  <rect x="48" y="128" width="884" height="212" rx="18" fill="#fff" stroke="#fecaca" stroke-width="2"/>
+  <rect x="48" y="128" width="12" height="212" rx="6" fill="#dc2626"/>
+  <text x="82" y="171" class="head" fill="#b91c1c">撤销</text>
+  <text x="82" y="204" class="body">视为自始无效</text>
+  <path d="M880 232 H170 M170 232 L182 225 M170 232 L182 239" fill="none"
+        stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="170" y="260" class="small">生效日期</text>
+  <text x="878" y="260" text-anchor="end" class="small">作出撤销决定</text>
+  <rect x="168" y="272" width="712" height="36" rx="18" fill="#fee2e2"/>
+  <text x="524" y="295" text-anchor="middle" class="label" fill="#b91c1c">效力回溯至起点</text>
+
+  <rect x="48" y="370" width="884" height="212" rx="18" fill="#fff" stroke="#bbf7d0" stroke-width="2"/>
+  <rect x="48" y="370" width="12" height="212" rx="6" fill="#16a34a"/>
+  <text x="82" y="413" class="head" fill="#15803d">废止</text>
+  <text x="82" y="446" class="body">自废止之日起失效</text>
+  <line x1="168" y1="510" x2="880" y2="510" stroke="#cbd5e1" stroke-width="4"/>
+  <rect x="168" y="490" width="430" height="40" rx="18" fill="#dcfce7"/>
+  <rect x="598" y="490" width="282" height="40" rx="18" fill="#f1f5f9"/>
+  <line x1="598" y1="484" x2="598" y2="548" stroke="#64748b" stroke-width="3"/>
+  <text x="170" y="474" class="small">生效日期</text>
+  <text x="598" y="474" text-anchor="middle" class="small">废止日期</text>
+  <text x="384" y="516" text-anchor="middle" class="label" fill="#15803d">此前效力不被废止行为抹去</text>
+  <text x="738" y="516" text-anchor="middle" class="label" fill="#475569">自该日起失效</text>
+
+  <rect x="48" y="612" width="884" height="68" rx="16" fill="#e0f2fe"/>
+  <text x="74" y="642" class="label" fill="#075985">记忆</text>
+  <text x="146" y="642" class="body">撤销从头无效　·　废止从此失效　·　失效不等于必须销毁</text>
+  <text x="74" y="666" class="small">依据《党政机关公文处理工作条例》第 33—36 条。既往具体行为仍按相关法律规定处理。</text>
+</svg>

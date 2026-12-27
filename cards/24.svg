@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="960" viewBox="0 0 1080 960" role="img" aria-labelledby="title desc">
+  <title id="title">“三个代表”重要思想核心知识与历史节点</title>
+  <desc id="desc">展示时代课题、三个代表的规范表述、关键核心本质及2000年至2002年的形成发展节点。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #526174; }
+      .head { font-size: 23px; font-weight: 800; }
+      .body { font-size: 19px; }
+      .small { font-size: 16px; fill: #526174; }
+      .key { font-size: 20px; font-weight: 750; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1080" height="960" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">“三个代表”重要思想 · 核心速记</text>
+  <text x="56" y="105" class="sub">先记时代课题，再按“生产力—文化—人民”复述规范表述</text>
+
+  <rect x="50" y="132" width="980" height="82" rx="18" fill="#172554" />
+  <text x="82" y="165" class="small white">时代课题</text>
+  <text x="82" y="195" class="head white">建设什么样的党、怎样建设党</text>
+
+  <text x="54" y="264" class="head">三个代表：固定搭配不可换词</text>
+  <rect x="50" y="286" width="310" height="188" rx="18" fill="#eff6ff" />
+  <rect x="385" y="286" width="310" height="188" rx="18" fill="#ecfdf5" />
+  <rect x="720" y="286" width="310" height="188" rx="18" fill="#fff7ed" />
+  <text x="78" y="330" class="small">代表中国先进生产力的</text>
+  <text x="78" y="375" class="head" fill="#1d4ed8">发展要求</text>
+  <text x="78" y="420" class="small">发展基础</text>
+  <text x="413" y="330" class="small">代表中国先进文化的</text>
+  <text x="413" y="375" class="head" fill="#047857">前进方向</text>
+  <text x="413" y="420" class="small">精神动力</text>
+  <text x="748" y="330" class="small">代表中国最广大人民的</text>
+  <text x="748" y="375" class="head" fill="#c2410c">根本利益</text>
+  <text x="748" y="420" class="small">出发点和落脚点</text>
+
+  <text x="54" y="528" class="head">关键 · 核心 · 本质</text>
+  <rect x="50" y="550" width="310" height="112" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2" />
+  <rect x="385" y="550" width="310" height="112" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2" />
+  <rect x="720" y="550" width="310" height="112" rx="16" fill="#ffffff" stroke="#fdba74" stroke-width="2" />
+  <text x="78" y="584" class="small">关键</text>
+  <text x="78" y="625" class="key">与时俱进</text>
+  <text x="413" y="584" class="small">核心</text>
+  <text x="413" y="625" class="key">党的先进性</text>
+  <text x="748" y="584" class="small">本质</text>
+  <text x="748" y="625" class="key">执政为民</text>
+
+  <text x="54" y="712" class="head">形成发展节点</text>
+  <line x1="170" y1="760" x2="910" y2="760" stroke="#94a3b8" stroke-width="3" />
+  <circle cx="210" cy="760" r="10" fill="#2563eb" />
+  <circle cx="540" cy="760" r="10" fill="#0f766e" />
+  <circle cx="870" cy="760" r="10" fill="#c2410c" />
+  <text x="210" y="804" text-anchor="middle" class="key">2000年2月</text>
+  <text x="210" y="833" text-anchor="middle" class="small">广东考察时提出</text>
+  <text x="540" y="804" text-anchor="middle" class="key">2001年7月1日</text>
+  <text x="540" y="833" text-anchor="middle" class="small">系统阐述科学内涵</text>
+  <text x="870" y="804" text-anchor="middle" class="key">2002年十六大</text>
+  <text x="870" y="833" text-anchor="middle" class="small">确立为指导思想并写入党章</text>
+
+  <rect x="50" y="875" width="980" height="52" rx="14" fill="#e2e8f0" />
+  <text x="540" y="909" text-anchor="middle" class="body">始终做到“三个代表”：立党之本 · 执政之基 · 力量之源</text>
+</svg>

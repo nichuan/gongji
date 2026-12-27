@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 790" role="img" aria-labelledby="title desc">
+  <title id="title">公文份号、发文字号与日期数字速记卡</title>
+  <desc id="desc">对照份号补零、发文字号顺序号不补零、年月日不补零，并标明单一和联合行文成文日期的确定方法。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 30px; font-weight: 750; }
+      .sub { font-size: 16px; fill: #596579; }
+      .head { font-size: 20px; font-weight: 700; }
+      .body { font-size: 16px; fill: #475569; }
+      .sample { font-size: 23px; font-weight: 750; }
+      .small { font-size: 14px; fill: #596579; }
+      .chip { font-size: 14px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1040" height="790" rx="28" fill="#f8fafc"/>
+  <text x="48" y="64" class="title">份号、发文字号与日期数字</text>
+  <text x="50" y="96" class="sub">用三个例子记住哪里要补零，哪里不补零。</text>
+
+  <g>
+    <rect x="48" y="132" width="296" height="226" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+    <rect x="48" y="132" width="296" height="12" rx="6" fill="#2563eb"/>
+    <text x="72" y="183" class="head" fill="#1d4ed8">份号</text>
+    <text x="72" y="213" class="body">一般用 6 位 3 号阿拉伯数字</text>
+    <rect x="72" y="238" width="248" height="61" rx="12" fill="#eff6ff"/>
+    <text x="196" y="278" text-anchor="middle" class="sample" fill="#1d4ed8">000008</text>
+    <text x="72" y="333" class="small">通用版心左上首行顶格，前补零</text>
+
+    <rect x="372" y="132" width="296" height="226" rx="18" fill="#fff" stroke="#c4b5fd" stroke-width="2"/>
+    <rect x="372" y="132" width="296" height="12" rx="6" fill="#7c3aed"/>
+    <text x="396" y="183" class="head" fill="#6d28d9">发文字号</text>
+    <text x="396" y="213" class="body">年份全称，顺序号不补零</text>
+    <rect x="396" y="238" width="248" height="61" rx="12" fill="#f5f3ff"/>
+    <text x="520" y="278" text-anchor="middle" font-size="20" font-weight="750" fill="#6d28d9">某教〔2026〕8号</text>
+    <text x="396" y="333" class="small">不用「第8号」，不用「008号」</text>
+
+    <rect x="696" y="132" width="296" height="226" rx="18" fill="#fff" stroke="#a7f3d0" stroke-width="2"/>
+    <rect x="696" y="132" width="296" height="12" rx="6" fill="#059669"/>
+    <text x="720" y="183" class="head" fill="#047857">日期</text>
+    <text x="720" y="213" class="body">年份写全，月日不补零</text>
+    <rect x="720" y="238" width="248" height="61" rx="12" fill="#ecfdf5"/>
+    <text x="844" y="278" text-anchor="middle" font-size="20" font-weight="750" fill="#047857">2026年3月8日</text>
+    <text x="720" y="333" class="small">不是「2026年03月08日」</text>
+  </g>
+
+  <rect x="48" y="392" width="944" height="64" rx="16" fill="#172554"/>
+  <text x="520" y="432" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">三项齐列时，自上而下：份号 → 密级和保密期限 → 紧急程度</text>
+
+  <text x="50" y="504" class="head">成文日期与印发日期看两个时点</text>
+  <g>
+    <rect x="48" y="526" width="296" height="170" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <text x="72" y="564" class="chip" fill="#2563eb">单一机关</text>
+    <text x="72" y="600" class="body">会议通过日</text>
+    <text x="72" y="629" class="body">或负责人签发日</text>
+    <text x="72" y="671" class="small">写在主体的成文日期位置</text>
+
+    <rect x="372" y="526" width="296" height="170" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <text x="396" y="564" class="chip" fill="#7c3aed">联合行文</text>
+    <text x="396" y="600" class="body">最后签发机关负责人</text>
+    <text x="396" y="629" class="body">签发的日期</text>
+    <text x="396" y="671" class="small">各联署机关都完成签发之后</text>
+
+    <rect x="696" y="526" width="296" height="170" rx="18" fill="#fff" stroke="#cbd5e1"/>
+    <text x="720" y="564" class="chip" fill="#059669">印发日期</text>
+    <text x="720" y="600" class="body">公文送印的日期</text>
+    <text x="720" y="629" class="body">数字规则相同，不补零</text>
+    <text x="720" y="671" class="small">写在末页版记并加「印发」</text>
+  </g>
+  <text x="50" y="748" class="small">依据 GB/T 9704—2012 第 7.2.1—7.2.3、7.2.5、7.3.5.4 和 7.4.3 条。</text>
+</svg>

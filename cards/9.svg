@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="930" viewBox="0 0 1280 930" role="img" aria-labelledby="title desc">
+  <title id="title">公文附件、署名与印章版式速记卡</title>
+  <desc id="desc">展示附件说明、发文机关署名、成文日期、印章、附件正文和版记的顺序及联合行文印章对应规则。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .bg { fill: #f5f7fb; }
+      .title { font-size: 34px; font-weight: 700; fill: #172b4d; }
+      .sub { font-size: 18px; fill: #52627a; }
+      .h { font-size: 20px; font-weight: 700; fill: #17324d; }
+      .b { font-size: 17px; fill: #3f5066; }
+      .s { font-size: 16px; fill: #52627a; }
+      .paper { fill: #fff; stroke: #cfd8e5; stroke-width: 2; }
+      .blue { fill: #e8f2ff; }
+      .green { fill: #eaf7f3; }
+      .amber { fill: #fff4df; }
+      .tag { font-size: 16px; font-weight: 700; fill: #fff; }
+      .seal { fill: #fff1ef; fill-opacity: .65; stroke: #c44b43; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="930" rx="28"/>
+  <text class="title" x="56" y="66">公文版式｜附件、署名与印章</text>
+  <text class="sub" x="56" y="101">先记正文结束后的顺序，再分清单一机关和联合行文的落款关系。</text>
+
+  <rect class="paper" x="56" y="137" width="430" height="602" rx="18"/>
+  <text class="h" x="84" y="179">正文页至版记的顺序</text>
+  <rect x="94" y="209" width="354" height="74" rx="14" class="blue"/>
+  <text class="b" x="271" y="252" text-anchor="middle">正文</text>
+  <path d="M271 284 V309" stroke="#728198" stroke-width="2"/>
+  <rect x="94" y="311" width="354" height="76" rx="14" class="green"/>
+  <text class="b" x="271" y="343" text-anchor="middle">附件说明</text>
+  <text class="s" x="271" y="368" text-anchor="middle">正文下空一行；多件附件按序编号</text>
+  <path d="M271 388 V413" stroke="#728198" stroke-width="2"/>
+  <rect x="94" y="415" width="354" height="96" rx="14" class="amber"/>
+  <text class="b" x="271" y="449" text-anchor="middle">机关署名 · 成文日期 · 印章</text>
+  <text class="s" x="271" y="479" text-anchor="middle">附注排在成文日期下一行</text>
+  <path d="M271 512 V537" stroke="#728198" stroke-width="2"/>
+  <rect x="94" y="539" width="354" height="76" rx="14" fill="#eeeafe"/>
+  <text class="b" x="271" y="571" text-anchor="middle">附件另面编排</text>
+  <text class="s" x="271" y="596" text-anchor="middle">放在版记之前，与正文一起装订</text>
+  <path d="M271 616 V641" stroke="#728198" stroke-width="2"/>
+  <rect x="94" y="643" width="354" height="64" rx="14" fill="#edf0f5"/>
+  <text class="b" x="271" y="682" text-anchor="middle">版记｜抄送、印发信息</text>
+
+  <rect x="526" y="137" width="698" height="265" rx="20" fill="#fff" stroke="#dce3ee" stroke-width="2"/>
+  <text class="h" x="556" y="179">附件说明与附件本体</text>
+  <text class="b" x="556" y="222">正文下空一行左空二字写“附件：”及名称。</text>
+  <text class="b" x="556" y="257">多个附件用阿拉伯数字标顺序号；名称与附件本体一致。</text>
+  <text class="s" x="556" y="292">附件名称末尾无标点。另面编排时，附件标题居版心第三行。</text>
+  <text class="s" x="556" y="326">分开装订时，附件首页左上角先排文号，再排“附件”及顺序号。</text>
+  <rect x="556" y="348" width="632" height="34" rx="17" fill="#53627a"/>
+  <text class="tag" x="872" y="371" text-anchor="middle">附件说明与本体的顺序、名称要对应</text>
+
+  <rect x="526" y="426" width="698" height="313" rx="20" fill="#fff" stroke="#dce3ee" stroke-width="2"/>
+  <text class="h" x="556" y="468">印章与署名：一一对应</text>
+  <text class="b" x="556" y="512">单一机关</text>
+  <rect x="556" y="531" width="264" height="146" rx="14" fill="#f7f9fc" stroke="#dce3ee"/>
+  <circle cx="688" cy="588" r="46" class="seal"/>
+  <text class="s" x="688" y="598" text-anchor="middle">机关署名</text>
+  <text class="s" x="688" y="620" text-anchor="middle">成文日期</text>
+  <text class="s" x="688" y="665" text-anchor="middle">印章居中下压署名和日期</text>
+
+  <text class="b" x="852" y="512">联合行文</text>
+  <rect x="852" y="531" width="336" height="146" rx="14" fill="#f7f9fc" stroke="#dce3ee"/>
+  <circle cx="942" cy="588" r="46" class="seal"/>
+  <text class="s" x="942" y="598" text-anchor="middle">主办机关</text>
+  <circle cx="1097" cy="588" r="46" class="seal"/>
+  <text class="s" x="1097" y="598" text-anchor="middle">联署机关</text>
+  <text class="s" x="1097" y="620" text-anchor="middle">成文日期</text>
+  <text class="s" x="1020" y="665" text-anchor="middle">末枚印章同时下压署名和成文日期</text>
+
+  <rect x="56" y="774" width="1168" height="106" rx="20" fill="#fff1ef" stroke="#f2c4bd" stroke-width="2"/>
+  <text class="h" x="84" y="814">易错提醒</text>
+  <text class="b" x="84" y="848">联合行文看“署名—印章”逐一对应；附件在版记之前。无印章公文的署名与日期按对应格式另行编排。</text>
+  <text class="s" x="84" y="871">依据 GB/T 9704—2012 第 7.3.4—7.3.7 条；具体空行、对齐和用字以标准原文为准。</text>
+</svg>

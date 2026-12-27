@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">管理层次与卡茨三种管理技能</title><desc id="desc">概念技能对高层相对更重要，技术技能对基层相对更重要，人际技能各层都重要。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.card{fill:#fff;stroke:#d7e0ec;stroke-width:2}</style></defs>
+  <rect class="bg" width="1000" height="560" rx="24"/><text class="title" x="48" y="62">卡茨三技能｜层次不同，侧重不同</text>
+  <rect class="card" x="48" y="105" width="904" height="98" rx="15"/><text class="h" x="78" y="146">高层管理者</text><text class="b" x="320" y="146">概念技能相对更重要</text><text class="s" x="320" y="177">把握全局、看清组织与环境的关系</text>
+  <rect class="card" x="48" y="216" width="904" height="98" rx="15"/><text class="h" x="78" y="257">中层管理者</text><text class="b" x="320" y="257">协调上下、统筹部门工作</text><text class="s" x="320" y="288">概念、技术和人际技能都要结合</text>
+  <rect class="card" x="48" y="327" width="904" height="98" rx="15"/><text class="h" x="78" y="368">基层管理者</text><text class="b" x="320" y="368">技术技能相对更重要</text><text class="s" x="320" y="399">指导日常工作、解决现场问题</text>
+  <rect x="48" y="448" width="904" height="76" rx="15" fill="#e8f6ef"/><text class="h" x="78" y="480">人际技能</text><text class="b" x="260" y="480">各层管理者都需要：沟通、协作、激励与处理关系。</text>
+  <text class="s" x="500" y="546" text-anchor="middle">强调“相对重要性”，不表示任何层级可以缺少其余技能。</text>
+</svg>

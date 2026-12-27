@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1900" viewBox="0 0 900 1900" role="img" aria-labelledby="title desc">
+  <title id="title">社会主义基本经济制度复习卡</title>
+  <desc id="desc">三项制度构成、两个主体、一个体制，以及公有制主体地位和国有经济主导作用的辨析。</desc>
+  <rect width="900" height="1900" fill="#101719"/>
+  <rect x="18" y="18" width="864" height="1864" rx="30" fill="none" stroke="#344149" stroke-width="2"/>
+
+  <rect x="42" y="42" width="816" height="126" rx="22" fill="#244f78"/>
+  <text x="450" y="122" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="49" font-weight="700">社会主义基本经济制度</text>
+  <text x="450" y="218" text-anchor="middle" fill="#c8d5de" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30">三项并列 · 两个主体 · 一个体制</text>
+
+  <text x="54" y="286" fill="#edf3f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700">三项制度构成</text>
+
+  <rect x="48" y="314" width="804" height="174" rx="22" fill="#e4eefb"/>
+  <text x="78" y="357" fill="#28527c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">01　所有制 · 生产资料归谁</text>
+  <text x="78" y="411" fill="#17232c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700">公有制为主体</text>
+  <text x="78" y="454" fill="#17232c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="31">多种所有制经济共同发展</text>
+
+  <rect x="48" y="506" width="804" height="174" rx="22" fill="#e5f2e9"/>
+  <text x="78" y="549" fill="#276a53" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">02　分配制度 · 收入如何分配</text>
+  <text x="78" y="603" fill="#172a24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700">按劳分配为主体</text>
+  <text x="78" y="646" fill="#172a24" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="31">多种分配方式并存</text>
+
+  <rect x="48" y="698" width="804" height="174" rx="22" fill="#fff0d9"/>
+  <text x="78" y="741" fill="#9a6320" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">03　经济体制 · 资源如何配置</text>
+  <text x="78" y="805" fill="#30271b" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700">社会主义市场经济体制</text>
+
+  <text x="54" y="925" fill="#edf3f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700">必背考点</text>
+  <rect x="48" y="952" width="804" height="207" rx="22" fill="#1a252b" stroke="#344149" stroke-width="2"/>
+  <text x="78" y="1002" fill="#dce6eb" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">确立节点</text>
+  <text x="300" y="1002" fill="#f0f4f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27">党的十九届四中全会将三项一并纳入</text>
+  <line x1="78" y1="1020" x2="822" y2="1020" stroke="#344149" stroke-width="2"/>
+  <text x="78" y="1066" fill="#dce6eb" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">两个主体</text>
+  <text x="300" y="1066" fill="#f0f4f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27">公有制 · 按劳分配</text>
+  <line x1="78" y1="1084" x2="822" y2="1084" stroke="#344149" stroke-width="2"/>
+  <text x="78" y="1130" fill="#dce6eb" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700">一个体制</text>
+  <text x="300" y="1130" fill="#f0f4f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27">社会主义市场经济体制</text>
+
+  <text x="54" y="1210" fill="#edf3f6" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700">易混辨析：主体 ≠ 主导</text>
+  <rect x="48" y="1238" width="804" height="304" rx="22" fill="#1a252b" stroke="#344149" stroke-width="2"/>
+  <rect x="68" y="1258" width="764" height="120" rx="16" fill="#e4eefb"/>
+  <text x="92" y="1302" fill="#28527c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700">公有制为主体</text>
+  <text x="92" y="1344" fill="#17232c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="25">公有资产在社会总资产中占优势，既看数量也看质量。</text>
+  <rect x="68" y="1400" width="764" height="122" rx="16" fill="#fff0d9"/>
+  <text x="92" y="1445" fill="#9a6320" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700">国有经济起主导作用</text>
+  <text x="92" y="1488" fill="#30271b" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="25">主要看对国民经济的控制力，尤其是命脉行业和关键领域。</text>
+
+  <rect x="48" y="1570" width="804" height="142" rx="22" fill="#332a1d" stroke="#6b512d" stroke-width="2"/>
+  <text x="78" y="1614" fill="#f0c77e" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700">易错提醒</text>
+  <text x="78" y="1661" fill="#fff2d8" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="26">社会主义市场经济体制也是基本经济制度的组成部分。</text>
+  <text x="450" y="1770" text-anchor="middle" fill="#dce6eb" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700">记忆钩子：两个主体，一个体制；公有看资产，国有看控制。</text>
+</svg>

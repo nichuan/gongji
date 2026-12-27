@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1340" viewBox="0 0 1080 1340" role="img" aria-labelledby="title desc">
+  <title id="title">邓小平理论会议时间轴速记卡</title>
+  <desc id="desc">从十一届三中全会到十五大，按历史顺序标记改革开放、初级阶段、市场目标和邓小平理论名称写入党章等考点。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #536276; }
+      .year { font-size: 20px; font-weight: 800; fill: #ffffff; }
+      .event { font-size: 20px; font-weight: 800; }
+      .detail { font-size: 16px; fill: #536276; }
+      .tag { font-size: 17px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="1080" height="1340" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">邓小平理论 · 会议时间轴</text>
+  <text x="56" y="104" class="sub">把“初级阶段、市场目标、理论名称”放回正确历史节点</text>
+  <rect x="50" y="128" width="980" height="70" rx="16" fill="#172554" />
+  <text x="540" y="173" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff">三中改革　·　十二特色　·　十三初级　·　十四市场　·　十五理论</text>
+
+  <path d="M115 246 V924" fill="none" stroke="#cbd5e1" stroke-width="6" />
+
+  <circle cx="115" cy="258" r="37" fill="#2563eb" />
+  <text x="115" y="265" text-anchor="middle" class="year">1978</text>
+  <rect x="174" y="218" width="856" height="82" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2" />
+  <text x="202" y="250" class="event" fill="#1d4ed8">十一届三中全会</text>
+  <text x="202" y="278" class="detail">工作中心转移，开启改革开放历史新时期。</text>
+
+  <circle cx="115" cy="386" r="37" fill="#0f766e" />
+  <text x="115" y="393" text-anchor="middle" class="year">1982</text>
+  <rect x="174" y="346" width="856" height="82" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2" />
+  <text x="202" y="378" class="event" fill="#0f766e">中共十二大</text>
+  <text x="202" y="406" class="detail">提出建设有中国特色的社会主义。</text>
+
+  <circle cx="115" cy="514" r="37" fill="#7c3aed" />
+  <text x="115" y="521" text-anchor="middle" class="year">1987</text>
+  <rect x="174" y="474" width="856" height="82" rx="16" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" />
+  <text x="202" y="506" class="event" fill="#6d28d9">中共十三大</text>
+  <text x="202" y="534" class="detail">系统阐述社会主义初级阶段理论，提出基本路线和三步走战略。</text>
+
+  <circle cx="115" cy="642" r="37" fill="#c2410c" />
+  <text x="115" y="649" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">1992</text>
+  <rect x="174" y="602" width="856" height="82" rx="16" fill="#ffffff" stroke="#fed7aa" stroke-width="2" />
+  <text x="202" y="634" class="event" fill="#c2410c">邓小平南方谈话</text>
+  <text x="202" y="662" class="detail">阐述社会主义本质、“三个有利于”及计划与市场都是经济手段。</text>
+
+  <circle cx="115" cy="770" r="37" fill="#d97706" />
+  <text x="115" y="777" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">1992</text>
+  <rect x="174" y="730" width="856" height="82" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2" />
+  <text x="202" y="762" class="event" fill="#b45309">中共十四大</text>
+  <text x="202" y="790" class="detail">明确市场经济体制改革目标，把建设有中国特色社会主义理论写入党章。</text>
+
+  <circle cx="115" cy="898" r="37" fill="#be123c" />
+  <text x="115" y="905" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">1997</text>
+  <rect x="174" y="858" width="856" height="82" rx="16" fill="#ffffff" stroke="#fecdd3" stroke-width="2" />
+  <text x="202" y="890" class="event" fill="#be123c">中共十五大</text>
+  <text x="202" y="918" class="detail">正式使用“邓小平理论”名称，并写入党章、确立为党的指导思想。</text>
+
+  <text x="54" y="994" font-size="23" font-weight="800">最容易混的三个节点</text>
+  <rect x="50" y="1016" width="300" height="160" rx="18" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2" />
+  <text x="76" y="1054" class="tag" fill="#1d4ed8">十三大 · 初级</text>
+  <text x="76" y="1090" font-size="17">初级阶段理论</text>
+  <text x="76" y="1120" font-size="17">基本路线 · 三步走</text>
+
+  <rect x="390" y="1016" width="300" height="160" rx="18" fill="#fffbeb" stroke="#fde68a" stroke-width="2" />
+  <text x="416" y="1054" class="tag" fill="#b45309">十四大 · 市场</text>
+  <text x="416" y="1090" font-size="17">社会主义市场经济体制目标</text>
+  <text x="416" y="1120" font-size="17">建设有中国特色社会主义</text>
+  <text x="416" y="1148" font-size="17">理论写入党章</text>
+
+  <rect x="730" y="1016" width="300" height="160" rx="18" fill="#fff1f2" stroke="#fecdd3" stroke-width="2" />
+  <text x="756" y="1054" class="tag" fill="#be123c">十五大 · 理论</text>
+  <text x="756" y="1090" font-size="17">正式使用“邓小平理论”</text>
+  <text x="756" y="1120" font-size="17">确立为党的指导思想</text>
+  <text x="756" y="1148" font-size="17">并写入党章</text>
+
+  <rect x="50" y="1200" width="980" height="84" rx="16" fill="#e2e8f0" />
+  <text x="540" y="1235" text-anchor="middle" font-size="18" font-weight="800">理论精髓：解放思想、实事求是</text>
+  <text x="540" y="1266" text-anchor="middle" font-size="16" fill="#536276">十四大与十五大的考点要按题干原词区分，不要只背年份。</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1000" viewBox="0 0 1080 1000" role="img" aria-labelledby="title desc">
+  <title id="title">毛泽东思想核心知识与13篇重要著作速记卡</title>
+  <desc id="desc">归纳活的灵魂、三大法宝、三大优良作风，并按年代列出正文覆盖的13篇重要著作及其考点关键词。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 32px; font-weight: 800; fill: #172b4d; }
+      .sub { font-size: 17px; fill: #536276; }
+      .group { font-size: 16px; font-weight: 700; fill: #17324d; }
+      .section { font-size: 22px; font-weight: 800; fill: #172b4d; }
+      .book { font-size: 15px; font-weight: 700; fill: #263b55; }
+      .key { font-size: 14px; fill: #536276; }
+      .year { font-size: 14px; font-weight: 700; fill: #006158; }
+      .foot { font-size: 15px; font-weight: 700; fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1080" height="1000" rx="28" fill="#f5f8fc"/>
+  <text x="54" y="62" class="title">毛泽东思想 · 核心记忆与重要著作</text>
+  <text x="56" y="94" class="sub">先分清三组总纲，再按年代配对著作与考点</text>
+
+  <rect x="50" y="116" width="980" height="142" rx="20" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="76" y="151" class="group">活的灵魂｜实事求是 · 群众路线 · 独立自主</text>
+  <text x="76" y="193" class="group">三大法宝｜统一战线 · 武装斗争 · 党的建设</text>
+  <text x="76" y="235" class="group">三大优良作风｜理论联系实际 · 密切联系群众 · 批评和自我批评</text>
+
+  <text x="54" y="300" class="section">重要著作 13 篇｜年代—关键词</text>
+  <text x="1022" y="300" text-anchor="end" class="sub">按年份排序</text>
+
+  <g>
+    <rect x="50" y="320" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="346" class="book">《中国社会各阶级的分析》</text>
+    <text x="500" y="346" text-anchor="end" class="year">1925</text>
+    <text x="68" y="370" class="key">革命的敌友问题</text>
+
+    <rect x="50" y="392" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="418" class="book">《湖南农民运动考察报告》</text>
+    <text x="500" y="418" text-anchor="end" class="year">1927</text>
+    <text x="68" y="442" class="key">农民在革命中的重要作用</text>
+
+    <rect x="50" y="464" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="490" class="book">《星星之火，可以燎原》</text>
+    <text x="500" y="490" text-anchor="end" class="year">1930</text>
+    <text x="68" y="514" class="key">农村革命道路</text>
+
+    <rect x="50" y="536" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="562" class="book">《反对本本主义》</text>
+    <text x="500" y="562" text-anchor="end" class="year">1930</text>
+    <text x="68" y="586" class="key">调查研究；没有调查，没有发言权</text>
+
+    <rect x="50" y="608" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="634" class="book">《实践论》</text>
+    <text x="500" y="634" text-anchor="end" class="year">1937</text>
+    <text x="68" y="658" class="key">认识与实践的辩证关系</text>
+
+    <rect x="50" y="680" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="706" class="book">《矛盾论》</text>
+    <text x="500" y="706" text-anchor="end" class="year">1937</text>
+    <text x="68" y="730" class="key">矛盾规律；具体问题具体分析</text>
+
+    <rect x="50" y="752" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="68" y="778" class="book">《论持久战》</text>
+    <text x="500" y="778" text-anchor="end" class="year">1938</text>
+    <text x="68" y="802" class="key">抗日战争及其战略</text>
+  </g>
+
+  <g>
+    <rect x="560" y="320" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="346" class="book">《〈共产党人〉发刊词》</text>
+    <text x="1010" y="346" text-anchor="end" class="year">1939</text>
+    <text x="578" y="370" class="key">三大法宝</text>
+
+    <rect x="560" y="392" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="418" class="book">《新民主主义论》</text>
+    <text x="1010" y="418" text-anchor="end" class="year">1940</text>
+    <text x="578" y="442" class="key">新民主主义政治、经济、文化纲领</text>
+
+    <rect x="560" y="464" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="490" class="book">《论联合政府》</text>
+    <text x="1010" y="490" text-anchor="end" class="year">1945</text>
+    <text x="578" y="514" class="key">三大优良作风</text>
+
+    <rect x="560" y="536" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="562" class="book">《论人民民主专政》</text>
+    <text x="1010" y="562" text-anchor="end" class="year">1949</text>
+    <text x="578" y="586" class="key">人民民主专政理论</text>
+
+    <rect x="560" y="608" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="634" class="book">《论十大关系》</text>
+    <text x="1010" y="634" text-anchor="end" class="year">1956</text>
+    <text x="578" y="658" class="key">探索适合国情的社会主义建设道路</text>
+
+    <rect x="560" y="680" width="470" height="66" rx="12" fill="#fff" stroke="#dbe3ed"/>
+    <text x="578" y="706" class="book">《关于正确处理人民内部矛盾的问题》</text>
+    <text x="1010" y="706" text-anchor="end" class="year">1957</text>
+    <text x="578" y="730" class="key">两类不同性质的社会矛盾</text>
+  </g>
+
+  <rect x="50" y="846" width="980" height="104" rx="18" fill="#172554"/>
+  <text x="78" y="883" class="foot">易混配对：发刊词—三大法宝；联合政府—三大优良作风；实践论—实践与认识。</text>
+  <text x="78" y="919" class="foot">论十大关系—社会主义建设道路；正确处理人民内部矛盾—两类社会矛盾。</text>
+</svg>

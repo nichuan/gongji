@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="820" viewBox="0 0 1080 820" role="img" aria-labelledby="title desc">
+  <title id="title">宪法公民权利与义务辨析卡</title>
+  <desc id="desc">区分仅属权利、既是权利又是义务、仅属义务的高频项目，并标注劳动者休息权。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 32px; font-weight: 800; }
+      .sub { font-size: 18px; fill: #536276; }
+      .head { font-size: 23px; font-weight: 800; }
+      .item { font-size: 19px; }
+      .small { font-size: 16px; fill: #536276; }
+      .center { font-size: 20px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="1080" height="820" rx="28" fill="#f5f8fc" />
+  <text x="54" y="68" class="title">宪法 · 公民基本权利与义务</text>
+  <text x="56" y="105" class="sub">先看事项属于哪一类，再检查题干有没有偷换“权利”“义务”</text>
+
+  <rect x="50" y="142" width="304" height="490" rx="22" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" />
+  <rect x="50" y="142" width="304" height="68" rx="22" fill="#2563eb" />
+  <text x="202" y="185" text-anchor="middle" class="head" fill="#ffffff">基本权利</text>
+  <text x="80" y="257" class="item">选举权和被选举权</text>
+  <text x="80" y="303" class="item">人身自由</text>
+  <text x="80" y="349" class="item">通信自由和通信秘密</text>
+  <text x="80" y="395" class="item">宗教信仰自由</text>
+  <text x="80" y="441" class="item">年老、疾病等情形下</text>
+  <text x="80" y="470" class="item">的物质帮助权</text>
+  <rect x="78" y="523" width="248" height="78" rx="14" fill="#dbeafe" />
+  <text x="202" y="555" text-anchor="middle" class="small">宗教自由是权利</text>
+  <text x="202" y="581" text-anchor="middle" class="small">不是公民必须履行的义务</text>
+
+  <rect x="388" y="142" width="304" height="490" rx="22" fill="#ecfdf5" stroke="#86efac" stroke-width="3" />
+  <rect x="388" y="142" width="304" height="68" rx="22" fill="#047857" />
+  <text x="540" y="185" text-anchor="middle" class="head" fill="#ffffff">既是权利也是义务</text>
+  <rect x="421" y="265" width="238" height="100" rx="18" fill="#d1fae5" />
+  <text x="540" y="326" text-anchor="middle" class="center">劳动</text>
+  <rect x="421" y="393" width="238" height="100" rx="18" fill="#d1fae5" />
+  <text x="540" y="454" text-anchor="middle" class="center">受教育</text>
+  <text x="540" y="554" text-anchor="middle" class="small">两项都要记作“双重属性”</text>
+  <text x="540" y="582" text-anchor="middle" class="small">不与纳税、服兵役混为一类</text>
+
+  <rect x="726" y="142" width="304" height="490" rx="22" fill="#fff7ed" stroke="#fdba74" stroke-width="2" />
+  <rect x="726" y="142" width="304" height="68" rx="22" fill="#c2410c" />
+  <text x="878" y="185" text-anchor="middle" class="head" fill="#ffffff">基本义务</text>
+  <text x="756" y="257" class="item">依法纳税</text>
+  <text x="756" y="303" class="item">依法服兵役</text>
+  <text x="756" y="349" class="item">保守国家秘密</text>
+  <text x="756" y="395" class="item">爱护公共财产</text>
+  <text x="756" y="441" class="item">维护国家统一和</text>
+  <text x="756" y="470" class="item">全国各民族团结</text>
+  <rect x="754" y="523" width="248" height="78" rx="14" fill="#ffedd5" />
+  <text x="878" y="555" text-anchor="middle" class="small">依法纳税、服兵役</text>
+  <text x="878" y="581" text-anchor="middle" class="small">属于义务，不是双重属性</text>
+
+  <rect x="50" y="662" width="980" height="112" rx="18" fill="#172554" />
+  <text x="82" y="707" font-size="20" font-weight="800" fill="#ffffff">易错边界</text>
+  <text x="82" y="744" font-size="17" fill="#e7edf5">劳动者有休息权；主体是劳动者。检查通信受法定事由、机关和程序限制。</text>
+</svg>

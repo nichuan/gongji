@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">西蒙的有限理性与满意原则</title><desc id="desc">信息和能力有限时，决策者按标准搜索并选择达到要求的可接受方案。</desc>
+  <defs><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:31px;font-weight:700;fill:#17324d}.h{font-size:21px;font-weight:700;fill:#17324d}.b{font-size:17px;fill:#3e526b}.s{font-size:15px;fill:#52627a}.arrow{stroke:#6680a0;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+  <rect class="bg" width="1000" height="500" rx="24"/><text class="title" x="48" y="60">西蒙｜有限理性，不等于随意决策</text>
+  <rect x="55" y="125" width="240" height="138" rx="17" fill="#e8f2ff"/><text class="h" x="175" y="168" text-anchor="middle">现实限制</text><text class="b" x="175" y="207" text-anchor="middle">信息不完整</text><text class="b" x="175" y="238" text-anchor="middle">时间与认知有限</text>
+  <rect x="380" y="125" width="240" height="138" rx="17" fill="#fff3df"/><text class="h" x="500" y="168" text-anchor="middle">有限理性</text><text class="b" x="500" y="207" text-anchor="middle">无法穷尽全部方案</text><text class="b" x="500" y="238" text-anchor="middle">难以证明绝对最优</text>
+  <rect x="705" y="125" width="240" height="138" rx="17" fill="#e8f6ef"/><text class="h" x="825" y="168" text-anchor="middle">满意原则</text><text class="b" x="825" y="207" text-anchor="middle">先设可接受标准</text><text class="b" x="825" y="238" text-anchor="middle">达到要求后停止搜索</text>
+  <path class="arrow" d="M295 194H370m-8-7 8 7-8 7 M620 194H695m-8-7 8 7-8 7"/>
+  <rect x="100" y="321" width="800" height="104" rx="17" fill="#fff" stroke="#d7e0ec" stroke-width="2"/><text class="h" x="500" y="361" text-anchor="middle">用事先确定的标准核对方案</text><text class="s" x="500" y="394" text-anchor="middle">例如按预算上限和最低质量要求评估方案，达标即可结束搜索。</text>
+</svg>

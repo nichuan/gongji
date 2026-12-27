@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 563" width="960" height="563" role="img" aria-labelledby="title desc">
+<title id="title">财政政策与货币政策</title>
+<desc id="desc">财政政策和货币政策的典型扩张紧缩工具，以及央行买卖证券的流动性方向。</desc>
+<rect x="0" y="0" width="960" height="563" rx="0" fill="#f3f6fa"/>
+<rect x="32" y="28" width="6" height="78" rx="3" fill="#2c668d"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="55" y="65" font-size="36" fill="#172d45" font-weight="700" text-anchor="start">财政政策与货币政策</text>
+<text x="56" y="100" font-size="20" fill="#4b637b" font-weight="400" text-anchor="start">看操作主体和工具，再判断对总需求的方向</text>
+<rect x="40" y="125" width="430" height="182" rx="16" fill="#e5efff"/>
+<text x="64" y="161" font-size="23" fill="#204985" font-weight="700" text-anchor="start">财政政策 · 政府收支</text>
+<text x="64" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">政府支出、税收、转移支付</text>
+<text x="64" y="223" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">扩张：增支、减税</text>
+<text x="64" y="253" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">紧缩：减支、增税</text>
+<rect x="490" y="125" width="430" height="182" rx="16" fill="#e2f2ee"/>
+<text x="514" y="161" font-size="23" fill="#155d53" font-weight="700" text-anchor="start">货币政策 · 中央银行</text>
+<text x="514" y="193" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">存款准备金率、政策利率、公开市场操作</text>
+<text x="514" y="223" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">扩张：降准、降息、投放流动性</text>
+<text x="514" y="253" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">紧缩：升准、加息、回笼流动性</text>
+<rect x="40" y="324" width="880" height="154" rx="16" fill="#eeeafe"/>
+<text x="64" y="360" font-size="23" fill="#4b3b7b" font-weight="700" text-anchor="start">公开市场操作 · 看钱从哪儿来</text>
+<text x="64" y="392" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">央行买入证券 → 央行付款 → 向市场投放资金</text>
+<text x="64" y="422" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">央行卖出证券 → 市场付款 → 央行回笼资金</text>
+<text x="64" y="452" font-size="20" fill="#172d45" font-weight="400" text-anchor="start">逆回购在操作时投放，正回购在操作时回笼；到期方向相反。</text>
+<text x="42" y="526" font-size="17" fill="#4b637b" font-weight="400" text-anchor="start">题设若明确总需求不足，典型扩张组合是增支或减税，配合降准或降息。</text>
+</g>
+</svg>
