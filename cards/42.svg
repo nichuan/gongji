@@ -7,7 +7,7 @@
   <text class="b" x="270" y="126">申请仲裁前：当事人可选协商或调解，也可直接申请仲裁（第 5 条）</text>
   <text class="b" x="270" y="155">仲裁裁决前：仲裁庭应先行调解，协议依双方自愿（第 42 条）</text>
   <g transform="translate(0 110)">
-  <rect class="card" x="42" y="90" width="996" height="90" rx="16"/><text class="h" x="72" y="127">程序时间线</text><text class="b" x="270" y="126">收到申请后 5 日内决定是否受理｜受理后 45 日内裁决</text><text class="s" x="270" y="155">收到申请书副本后 10 日内答辩｜复杂案件经批准最多延长 15 日</text>
+  <rect class="card" x="42" y="90" width="996" height="90" rx="16"/><text class="h" x="72" y="127">程序时间线</text><text class="b" x="270" y="126">收申请后 5 个工作日内决定是否受理｜受理后 45 个自然日内裁决</text><text class="s" x="270" y="155">收申请书副本后 10 个工作日内答辩｜复杂案件经批准最多延长 15 个自然日</text>
   <rect x="42" y="204" width="996" height="62" rx="14" fill="#e8f2ff"/><text class="h" x="72" y="242">普通仲裁时效：1 年</text><text class="b" x="330" y="242">从知道或应当知道权利被侵害之日起计算；在职追索欠薪有特别规则。</text>
   <rect class="card" x="42" y="290" width="996" height="68" rx="14"/><text class="h" x="540" y="332" text-anchor="middle">劳动争议诉讼原则上仲裁前置。裁决后按类型和当事人判断救济。</text>
   <rect x="42" y="382" width="470" height="190" rx="16" fill="#e8f6ef"/><text class="h" x="72" y="420">非终局裁决</text><text class="b" x="72" y="462">劳动者：收到裁决书后 15 日内起诉</text><text class="b" x="72" y="501">用人单位：收到裁决书后 15 日内起诉</text><text class="s" x="72" y="542">双方均走普通起诉救济。</text>

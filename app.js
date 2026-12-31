@@ -178,7 +178,7 @@ function home() {
             .map((word) => `<span>${word}</span>`)
             .join(
               "",
-            )}</p><small>${inSubject(x).length} 篇笔记 <i></i> ${topicCards(x).length} 张图卡</small></a>`,
+            )}</p><small>笔记 ${inSubject(x).length} <i></i> 图卡 ${topicCards(x).length}</small></a>`,
       )
       .join("") +
     "</div>" +
@@ -195,7 +195,7 @@ function article(n) {
   box.innerHTML = n.html;
   const headings = [...box.querySelectorAll("h2")];
   headings.forEach((h, i) => {
-    h.id = "part-" + i;
+    h.id = `note/${n.id}/${i}`;
   });
   box.querySelectorAll("img").forEach((i) => {
     i.tabIndex = 0;
@@ -390,7 +390,8 @@ function render() {
       [n.id, ...get("recent").filter((i) => i !== n.id)].slice(0, 5),
     );
     if (main.dataset.note !== n.id) main.innerHTML = article(n);
-    if (/^\d+$/.test(part)) target = document.getElementById("part-" + part);
+    if (/^\d+(?:-\d+)?$/.test(part))
+      target = document.getElementById(`note/${n.id}/${part}`);
   } else if (k === "gallery" && (valid || all)) {
     const pics = all ? [...cards] : topicCards(v);
     main.innerHTML =

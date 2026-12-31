@@ -1,5 +1,6 @@
 // Run with Node.js from the repository root. No runtime dependency or account required.
 import { strict as assert } from "node:assert";
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 globalThis.window = globalThis;
@@ -25,11 +26,24 @@ for (const item of quiz) {
       item.subject,
     );
 }
+const destinations = new Set(notes.map((note) => "note/" + note.id));
 for (const note of notes) {
-  for (const [, target] of note.html.matchAll(/href="#note\/([^"]+)"/g))
-    assert(ids.has(target), "Missing note " + target);
-  for (const [, src] of note.html.matchAll(/(?:src|href)="(cards\/[^"]+)"/g))
-    assert(existsSync(src), "Missing figure " + src);
+  for (const [, id] of note.html.matchAll(/<h[23] id="([^"]+)"/g)) {
+    assert(
+      id.startsWith(`note/${note.id}/`) && !destinations.has(id),
+      "Invalid section " + id,
+    );
+    destinations.add(id);
+  }
+}
+for (const note of notes) {
+  for (const [, target] of note.html.matchAll(/href="#(note\/[^"]+)"/g))
+    assert(destinations.has(target), "Missing destination " + target);
+  for (const [, src] of note.html.matchAll(/(?:src|href)="(cards\/[^"]+)"/g)) {
+    const [file, version] = src.split("?v=");
+    assert(existsSync(file), "Missing figure " + src);
+    if (version) assert.equal(version, assetVersion(file), "Stale figure " + src);
+  }
   if (note.lesson)
     assert.equal(quiz.filter((q) => q.lessonId === note.id).length, 2);
 }
@@ -78,11 +92,25 @@ ${articles}
 <a class="up" href="#contents" aria-label="回到目录">↑</a>
 </main></html>
 `;
-if (process.argv.includes("--check"))
-  assert.equal(
-    readFileSync("reading.html", "utf8") === html,
-    true,
-    "Regenerate with node build-reading.mjs",
-  );
-else writeFileSync("reading.html", html);
+function assetVersion(file) {
+  return createHash("sha256")
+    .update(readFileSync(file))
+    .digest("hex")
+    .slice(0, 10);
+}
+
+// 共享题目和讲义编号的脚本需要一起更新，避免浏览器混用不同版本。
+const entry = readFileSync("index.html", "utf8").replace(
+  /<script src="([\w-]+\.js)(?:\?v=[a-f0-9]+)?">/g,
+  (_, file) => `<script src="${file}?v=${assetVersion(file)}">`,
+);
+for (const [file, content] of [
+  ["reading.html", html],
+  ["index.html", entry],
+]) {
+  if (existsSync(file) && readFileSync(file, "utf8") === content) continue;
+  if (process.argv.includes("--check"))
+    assert.fail("Regenerate " + file + " with node build-reading.mjs");
+  writeFileSync(file, content);
+}
 console.log("Verified", notes.length, "notes and", quiz.length, "questions");

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
-  <title id="title">管理学第一课知识地图</title>
+  <title id="title">管理基础知识地图</title>
   <desc id="desc">管理者协调资源，通过计划、组织、领导、控制实现组织目标。</desc>
   <defs><style>
     text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.bg{fill:#f5f7fb}.title{font-size:32px;font-weight:700;fill:#17324d}
@@ -7,7 +7,7 @@
     .b{font-size:18px;fill:#3e526b}.arrow{stroke:#6680a0;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
   </style></defs>
   <rect class="bg" width="1000" height="520" rx="24"/>
-  <text class="title" x="48" y="60">管理学第一课｜从目标到结果</text>
+  <text class="title" x="48" y="60">管理基础｜从目标到结果</text>
   <text class="sub" x="48" y="94">管理者协调人力、物力、信息与时间，推动组织达成目标。</text>
   <rect class="box" x="48" y="132" width="904" height="95" rx="18"/>
   <text class="h" x="500" y="172" text-anchor="middle">管理</text>
